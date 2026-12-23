@@ -245,7 +245,7 @@ pub async fn confirm_result(
         }
     };
 
-    if year < 11 || year > 33 {
+    if year < 11 || year > 34 {
         return Err((
             StatusCode::BAD_REQUEST,
             Json(serde_json::json!({
