@@ -1,3494 +1,3494 @@
 [
   {
     "code": "sur",
-    "name": "Surowa zima",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_sur/",
-    "rating": 8800,
     "stage": 3,
+    "year": 28,
+    "rating": 8800,
+    "name": "Surowa zima",
     "url": "https://szkopul.edu.pl/problemset/problem/QCCQf92wAoWAOoJ3tHoypvp3/site/",
-    "year": 28
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_sur/"
   },
   {
     "code": "wyr",
-    "name": "Zadanie Wyrównywanie terenu",
-    "omowienie_url": null,
-    "rating": 8800,
     "stage": 3,
+    "year": 19,
+    "rating": 8800,
+    "name": "Zadanie Wyr\u00f3wnywanie terenu",
     "url": "https://szkopul.edu.pl/problemset/problem/ba-ep4dx0P4_GYxLz15iJVVm/site/",
-    "year": 19
+    "omowienie_url": null
   },
   {
     "code": "lus",
-    "name": "Zadanie Lustrzana pułapka",
-    "omowienie_url": null,
-    "rating": 8800,
     "stage": 3,
+    "year": 12,
+    "rating": 8800,
+    "name": "Zadanie Lustrzana pu\u0142apka",
     "url": "https://szkopul.edu.pl/problemset/problem/fNjmmASbl-0BUyNIqwXSwbyn/site/",
-    "year": 12
+    "omowienie_url": null
   },
   {
     "code": "dwa",
-    "name": "Zadanie Dwa przyjęcia",
-    "omowienie_url": null,
-    "rating": 8400,
     "stage": 3,
+    "year": 12,
+    "rating": 8400,
+    "name": "Zadanie Dwa przyj\u0119cia",
     "url": "https://szkopul.edu.pl/problemset/problem/VTgYcRFl4Fj0Z1o-SqFyaaD1/site/",
-    "year": 12
+    "omowienie_url": null
   },
   {
     "code": "slo",
-    "name": "Zadanie Słowa",
-    "omowienie_url": null,
+    "stage": 3,
+    "year": 16,
     "rating": 8300,
-    "stage": 3,
+    "name": "Zadanie S\u0142owa",
     "url": "https://szkopul.edu.pl/problemset/problem/2_ADV6xog8RC2Gk3RVQaGQGI/site/",
-    "year": 16
-  },
-  {
-    "code": "zyr",
-    "name": "Żyrandol",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_zyr/",
-    "rating": 8000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/AWwhm-sG6VDE2LwvWMCNS-fB/site/",
-    "year": 31
-  },
-  {
-    "code": "lab",
-    "name": "Labirynt",
-    "omowienie_url": null,
-    "rating": 8000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/TE77UNYEUxsFcrRxYRPc99na/site/",
-    "year": 20
+    "omowienie_url": null
   },
   {
     "code": "tor",
+    "stage": 3,
+    "year": 30,
+    "rating": 7900,
     "name": "Tort",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_tor/",
-    "rating": 7900,
-    "stage": 3,
     "url": "https://szkopul.edu.pl/problemset/problem/Rvfg8T1IHzs1k_B5X36_lVRO/site/",
-    "year": 30
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_tor/"
   },
   {
-    "code": "jas",
-    "name": "Zadanie Jaskinia",
-    "omowienie_url": null,
-    "rating": 7900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/CVyUUiyIE5hrdfmSYvON_5Np/site/",
-    "year": 11
-  },
-  {
-    "code": "egz",
-    "name": "Egzamin na prawo jazdy",
-    "omowienie_url": null,
-    "rating": 7900,
+    "code": "lab",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/nLSrpyeJ1JnFGbBORYVVavIQ/site/",
-    "year": 14
+    "year": 20,
+    "rating": 7900,
+    "name": "Labirynt",
+    "url": "https://szkopul.edu.pl/problemset/problem/TE77UNYEUxsFcrRxYRPc99na/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zyr",
+    "stage": 3,
+    "year": 31,
+    "rating": 7900,
+    "name": "\u017byrandol",
+    "url": "https://szkopul.edu.pl/problemset/problem/AWwhm-sG6VDE2LwvWMCNS-fB/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_zyr/"
   },
   {
     "code": "dys",
+    "stage": 3,
+    "year": 33,
+    "rating": 7900,
     "name": "Dyscyplina",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_dys/",
-    "rating": 7800,
-    "stage": 3,
     "url": "https://szkopul.edu.pl/problemset/problem/i1DZIWhPW7P03dKICkwxIB56/site/",
-    "year": 33
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_dys/"
   },
   {
-    "code": "pol",
-    "name": "Zadanie Polaryzacja",
-    "omowienie_url": null,
-    "rating": 7800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/vG3DC9--8cjl4sPNwjBj9ag6/site/",
-    "year": 20
+    "code": "jas",
+    "stage": 2,
+    "year": 11,
+    "rating": 7900,
+    "name": "Zadanie Jaskinia",
+    "url": "https://szkopul.edu.pl/problemset/problem/CVyUUiyIE5hrdfmSYvON_5Np/site/",
+    "omowienie_url": null
   },
   {
-    "code": "roz",
-    "name": "Rozdroża parzystości",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_roz/",
-    "rating": 7800,
+    "code": "egz",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/-7cqC3RrH4e-Ar7DWy4GKzLv/site/",
-    "year": 24
+    "year": 14,
+    "rating": 7900,
+    "name": "Egzamin na prawo jazdy",
+    "url": "https://szkopul.edu.pl/problemset/problem/nLSrpyeJ1JnFGbBORYVVavIQ/site/",
+    "omowienie_url": null
   },
   {
     "code": "zli",
-    "name": "Zliczanie Z",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_zli/",
-    "rating": 7700,
     "stage": 3,
+    "year": 33,
+    "rating": 7800,
+    "name": "Zliczanie Z",
     "url": "https://szkopul.edu.pl/problemset/problem/1M2UtUN-WqIVZu5YBXvVvrJw/site/",
-    "year": 33
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_zli/"
+  },
+  {
+    "code": "roz",
+    "stage": 3,
+    "year": 24,
+    "rating": 7800,
+    "name": "Rozdro\u017ca parzysto\u015bci",
+    "url": "https://szkopul.edu.pl/problemset/problem/-7cqC3RrH4e-Ar7DWy4GKzLv/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_roz/"
+  },
+  {
+    "code": "pol",
+    "stage": 3,
+    "year": 20,
+    "rating": 7800,
+    "name": "Zadanie Polaryzacja",
+    "url": "https://szkopul.edu.pl/problemset/problem/vG3DC9--8cjl4sPNwjBj9ag6/site/",
+    "omowienie_url": null
   },
   {
     "code": "nww",
-    "name": "NWW",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_nww/",
-    "rating": 7700,
     "stage": 3,
+    "year": 30,
+    "rating": 7700,
+    "name": "NWW",
     "url": "https://szkopul.edu.pl/problemset/problem/N_oYus0VcBjsFD0qH-AEBw_h/site/",
-    "year": 30
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_nww/"
   },
   {
     "code": "kod",
-    "name": "Zadanie Kod",
-    "omowienie_url": null,
-    "rating": 7700,
     "stage": 3,
+    "year": 16,
+    "rating": 7700,
+    "name": "Zadanie Kod",
     "url": "https://szkopul.edu.pl/problemset/problem/hAWG6xh9ehn2gjGUvkJ6qJmv/site/",
-    "year": 16
+    "omowienie_url": null
   },
   {
     "code": "akc",
-    "name": "Zadanie Akcja komandosów",
-    "omowienie_url": null,
-    "rating": 7700,
     "stage": 3,
+    "year": 12,
+    "rating": 7700,
+    "name": "Zadanie Akcja komandos\u00f3w",
     "url": "https://szkopul.edu.pl/problemset/problem/Cyqv1x7xJRdcwj24GKoOZyl3/site/",
-    "year": 12
+    "omowienie_url": null
   },
   {
     "code": "myj",
-    "name": "Zadanie Myjnie",
-    "omowienie_url": null,
-    "rating": 7700,
     "stage": 3,
+    "year": 22,
+    "rating": 7700,
+    "name": "Zadanie Myjnie",
     "url": "https://szkopul.edu.pl/problemset/problem/kYVp05sX8lzHWNwn93xjcYwH/site/",
-    "year": 22
+    "omowienie_url": null
   },
   {
     "code": "kag",
-    "name": "Zadanie Kaglony",
-    "omowienie_url": null,
-    "rating": 7700,
     "stage": 3,
+    "year": 11,
+    "rating": 7700,
+    "name": "Zadanie Kaglony",
     "url": "https://szkopul.edu.pl/problemset/problem/mjS3vRIqO5DliMOK5FBq6Nn6/site/",
-    "year": 11
+    "omowienie_url": null
   },
   {
     "code": "lat",
-    "name": "Zadanie Latarnia",
-    "omowienie_url": null,
-    "rating": 7600,
     "stage": 3,
+    "year": 17,
+    "rating": 7600,
+    "name": "Zadanie Latarnia",
     "url": "https://szkopul.edu.pl/problemset/problem/EncjSFKUGONaUWytbsYk6cSz/site/",
-    "year": 17
+    "omowienie_url": null
   },
   {
     "code": "jed",
-    "name": "Zadanie Jedynki",
-    "omowienie_url": null,
-    "rating": 7600,
     "stage": 3,
+    "year": 17,
+    "rating": 7600,
+    "name": "Zadanie Jedynki",
     "url": "https://szkopul.edu.pl/problemset/problem/SYv6VGnZ_7dhrf9WwAJgWBk_/site/",
-    "year": 17
+    "omowienie_url": null
   },
   {
     "code": "mak",
-    "name": "Zadanie Maksymalne rzędy permutacji",
-    "omowienie_url": null,
-    "rating": 7600,
     "stage": 3,
+    "year": 11,
+    "rating": 7600,
+    "name": "Zadanie Maksymalne rz\u0119dy permutacji",
     "url": "https://szkopul.edu.pl/problemset/problem/yGPiTBXT10gXduxMfkfZ93ix/site/",
-    "year": 11
+    "omowienie_url": null
   },
   {
     "code": "lic",
-    "name": "Licytacje",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_lic/",
-    "rating": 7600,
     "stage": 3,
+    "year": 33,
+    "rating": 7600,
+    "name": "Licytacje",
     "url": "https://szkopul.edu.pl/problemset/problem/OnOWgAFz2077iJuTKJvbNOCx/site/",
-    "year": 33
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_lic/"
   },
   {
     "code": "ogr",
-    "name": "Ogrodzenie",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_ogr/",
-    "rating": 7600,
     "stage": 3,
+    "year": 25,
+    "rating": 7600,
+    "name": "Ogrodzenie",
     "url": "https://szkopul.edu.pl/problemset/problem/guoc36QCEe4q47qruYB7HBV-/site/",
-    "year": 25
-  },
-  {
-    "code": "ins",
-    "name": "Zadanie Inspektor",
-    "omowienie_url": null,
-    "rating": 7500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/gU6QAKBXCu73bdEK3pc4m9u1/site/",
-    "year": 20
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_ogr/"
   },
   {
     "code": "ste",
+    "stage": 3,
+    "year": 33,
+    "rating": 7500,
     "name": "Steganografia",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_ste/",
-    "rating": 7500,
-    "stage": 3,
     "url": "https://szkopul.edu.pl/problemset/problem/Vc3EYISNd8DRaR6CC1g_4Dhy/site/",
-    "year": 33
-  },
-  {
-    "code": "zap",
-    "name": "Zapiekanki",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_zap/",
-    "rating": 7500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/w-dbshXVyRol4LIT9jeP-bNn/site/",
-    "year": 24
-  },
-  {
-    "code": "rze",
-    "name": "Rzeki",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_rze/",
-    "rating": 7500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/KxrjYJ-gIqnT7k6iL3aF-g3t/site/",
-    "year": 29
-  },
-  {
-    "code": "pra",
-    "name": "Zadanie Prawoskrętny wielbłąd",
-    "omowienie_url": null,
-    "rating": 7400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Ycgy3PbuMUIf8Cz2RdFpRCe4/site/",
-    "year": 12
-  },
-  {
-    "code": "red",
-    "name": "Redukcja połączeń",
-    "omowienie_url": null,
-    "rating": 7400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/8nZ0jURcTr-O3V0ASzQJOCpy/site/",
-    "year": 32
-  },
-  {
-    "code": "per",
-    "name": "Zadanie Permutacja",
-    "omowienie_url": null,
-    "rating": 7400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/YQSokeBN7xK7z8KccTxjfeDk/site/",
-    "year": 15
-  },
-  {
-    "code": "gob",
-    "name": "Zadanie Gobeliny",
-    "omowienie_url": null,
-    "rating": 7400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ET8hwff-zMJ9sm1GsnKlRl3i/site/",
-    "year": 20
-  },
-  {
-    "code": "bez",
-    "name": "Bezpieczeństwo minimalistyczne",
-    "omowienie_url": null,
-    "rating": 7300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/aSbIC_LB4H-CGMYPEVue5jFw/site/",
-    "year": 19
-  },
-  {
-    "code": "sie",
-    "name": "Siec spolecznosciowa",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_sie/",
-    "rating": 7300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/WXee5tUX6rqsi-SHbap30_oV/site/",
-    "year": 30
-  },
-  {
-    "code": "okr",
-    "name": "Zadanie Okresowość",
-    "omowienie_url": null,
-    "rating": 7300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/FoRguPpW1-czheh8UD_LniGy/site/",
-    "year": 18
-  },
-  {
-    "code": "wsc",
-    "name": "Zadanie Wschód-Zachód",
-    "omowienie_url": null,
-    "rating": 7300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/-Y8_7SoJ1a_l2Z5fBEgT71Fw/site/",
-    "year": 11
-  },
-  {
-    "code": "zga*",
-    "name": "Zgadywanka",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/OxEZy63ZXslDLW5aPw6XSch2/site/",
-    "year": 11
-  },
-  {
-    "code": "pal",
-    "name": "Palindromy",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/HZe8i5clz3sEyDRgoC0sYTaH/site/",
-    "year": 13
-  },
-  {
-    "code": "imp",
-    "name": "Impreza",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/e4VK0jOigVlfMWCyC6VMvNjG/site/",
-    "year": 32
-  },
-  {
-    "code": "mos",
-    "name": "Zadanie Mosty",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/BKM4bb6_C3OZsScdRxzaed8N/site/",
-    "year": 17
-  },
-  {
-    "code": "lam*",
-    "name": "Zadanie Lampki",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/SGVBRKdEJIMlqRk0S_saThBw/site/",
-    "year": 15
-  },
-  {
-    "code": "lap",
-    "name": "Laptopy",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_lap/",
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/L1i83aGCD9YRuZbt0NZqw6g3/site/",
-    "year": 30
-  },
-  {
-    "code": "buk",
-    "name": "Bukmacher",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_buk/",
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4fSL9gNn5xhmKxy8YtF8pA9i/site/",
-    "year": 31
-  },
-  {
-    "code": "pro",
-    "name": "Zadanie Konkurs programistyczny",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/V5GPagFaNYlHkVBoXtHbbAxX/site/",
-    "year": 18
-  },
-  {
-    "code": "pen",
-    "name": "Zadanie Pensje",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4nwnYqhu2gE6dB5aJUCiltnu/site/",
-    "year": 19
-  },
-  {
-    "code": "tur",
-    "name": "Turystyka",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/QGvPmh3HPUW0aZHn6EZuV-l1/site/",
-    "year": 21
-  },
-  {
-    "code": "wys",
-    "name": "Zadanie Wyspy",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/wPNHEHvCW-eLTl0dHA35gXfH/site/",
-    "year": 16
-  },
-  {
-    "code": "sta*",
-    "name": "Stacje benzynowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_sta/",
-    "rating": 7200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/w81PZBQWXQLxw58J7yQ2qGfw/site/",
-    "year": 31
-  },
-  {
-    "code": "sej*",
-    "name": "Zadanie Sejf",
-    "omowienie_url": null,
-    "rating": 7200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/do4gu8HfvR9IPBcbemF9ygKT/site/",
-    "year": 18
-  },
-  {
-    "code": "kup",
-    "name": "Zadanie Kupno gruntu",
-    "omowienie_url": null,
-    "rating": 7100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/KUCDVoRoWc5kQbNZPUrY5eYO/site/",
-    "year": 15
-  },
-  {
-    "code": "kuc",
-    "name": "Kucharz",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_kuc/",
-    "rating": 7100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/9NFtPM59qGWa7wdn570ifuP0/site/",
-    "year": 24
-  },
-  {
-    "code": "uci",
-    "name": "Zadanie Ucieczka",
-    "omowienie_url": null,
-    "rating": 7100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/l3nnsGcqPF6oba0wEKb07Ca0/site/",
-    "year": 15
-  },
-  {
-    "code": "pos",
-    "name": "Poszukiwania",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/IA0ujQ8R_JJmiyM9GAdxxfun/site/",
-    "year": 16
-  },
-  {
-    "code": "lam",
-    "name": "Zadanie Lampy słoneczne",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/GBNhbXwWhoCD5GHjNFAm_pOJ/site/",
-    "year": 21
-  },
-  {
-    "code": "lok",
-    "name": "Lokacja miasta",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/kmlK5IbCdIU-irH7fH0sNurg/site/",
-    "year": 32
-  },
-  {
-    "code": "pre",
-    "name": "Zadanie Prefiksufiks",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/oFbHZH1QYy8yYlyN9AezBIZb/site/",
-    "year": 19
-  },
-  {
-    "code": "ska",
-    "name": "Zadanie Skalniak",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/s5ECsFKlMHti0g29uVkdKlQw/site/",
-    "year": 14
-  },
-  {
-    "code": "squ*",
-    "name": "Zadanie Squarki",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/SuCISzzpTLd_Zi8dH9fwZRVD/site/",
-    "year": 19
-  },
-  {
-    "code": "sch",
-    "name": "Schody",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_2_sch/",
-    "rating": 7000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ZssB17GDoiGqYttYNAaEIoOh/site/",
-    "year": 32
-  },
-  {
-    "code": "tro",
-    "name": "Zadanie Trójkąty",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/oFbVh8iOGlqNYUUueTt5V9N4/site/",
-    "year": 15
-  },
-  {
-    "code": "wys",
-    "name": "Wyścig kolarski",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_wys/",
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/vi23594m9-57bDiIC-M_ydYe/site/",
-    "year": 31
-  },
-  {
-    "code": "tur",
-    "name": "Turniej trójinformatyczny",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_tur/",
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/URPMk7vthz60i1J3MT3XbIIO/site/",
-    "year": 25
-  },
-  {
-    "code": "szu",
-    "name": "Szum",
-    "omowienie_url": null,
-    "rating": 7000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/d59fuJ6NUoX5JP0yKtgT8hlI/site/",
-    "year": 32
-  },
-  {
-    "code": "met",
-    "name": "Zadanie Meteory",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/czzVm7v3I58TnPHzBgWiyELT/site/",
-    "year": 18
-  },
-  {
-    "code": "ogr*",
-    "name": "Ogrodzenie",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/V4Dd0K6T4K8AB9Nq7tQQEYTm/site/",
-    "year": 32
-  },
-  {
-    "code": "dzi*",
-    "name": "Zadanie Dziuple",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/atihJqrcNoLaL1fJoBZF1UA9/site/",
-    "year": 12
-  },
-  {
-    "code": "wag",
-    "name": "Zadanie Waga czwórkowa",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/yAp_TKw6g0VUWE2TJfzia9y0/site/",
-    "year": 14
-  },
-  {
-    "code": "tab",
-    "name": "Zadanie Tablice kierunkowe",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4roJ2TqCXhLN6ftK2jiWKlO9/site/",
-    "year": 22
-  },
-  {
-    "code": "met",
-    "name": "Meteory",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_met/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/k6tz-HdwVKUeP7p9RMpRE6RO/site/",
-    "year": 29
-  },
-  {
-    "code": "klo",
-    "name": "Klocki",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/dzRn8XS_ypGMFV-bqZLgBBB5/site/",
-    "year": 14
-  },
-  {
-    "code": "piz*",
-    "name": "Dostawca pizzy",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_piz/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/q_HBwDECevrQ2iQh1wT6ssx2/site/",
-    "year": 24
-  },
-  {
-    "code": "fes",
-    "name": "Zadanie Festyn",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Uj68uHfSzX4ZTxnFUWq7zN5E/site/",
-    "year": 19
-  },
-  {
-    "code": "kry",
-    "name": "Zadanie Kryształy",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/yR-PeT6cqju4_0heF5rfDbdJ/site/",
-    "year": 13
-  },
-  {
-    "code": "mis",
-    "name": "Misie-Patysie",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/8oUmi6G8bsCV8a3A6vhlV11O/site/",
-    "year": 11
-  },
-  {
-    "code": "oce",
-    "name": "Oceny",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_oce/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/0KG8REkSLNnY5sVkm7Aei_R7/site/",
-    "year": 24
-  },
-  {
-    "code": "kol*",
-    "name": "Zadanie Koleje",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/tNexGGGfl9rXi0IJkMjeA-SM/site/",
-    "year": 14
-  },
-  {
-    "code": "wys",
-    "name": "Zadanie Wyspy",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/wPNHEHvCW-eLTl0dHA35gXfH/site/",
-    "year": 11
-  },
-  {
-    "code": "per",
-    "name": "Permutacje",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_per/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/wMZ62WnmaHQL6UekhsCgrJWs/site/",
-    "year": 31
-  },
-  {
-    "code": "ska",
-    "name": "Skarb",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_ska/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/m4pT3jPq5bbo8jKks590ur2l/site/",
-    "year": 31
-  },
-  {
-    "code": "imp",
-    "name": "Zadanie Impreza",
-    "omowienie_url": null,
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/PCtteC6gKwc2ZikW8nUZzfyh/site/",
-    "year": 18
-  },
-  {
-    "code": "par",
-    "name": "Park linowy",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_par/",
-    "rating": 6900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/cjFRBobRWAkz8vO_c9ocKF3c/site/",
-    "year": 30
-  },
-  {
-    "code": "kom",
-    "name": "Komunikacja międzyplanetarna",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_kom/",
-    "rating": 6800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/43LcdhShos7i99wnVNtQYUUK/site/",
-    "year": 28
-  },
-  {
-    "code": "tou",
-    "name": "Zadanie Tour de Bajtocja",
-    "omowienie_url": null,
-    "rating": 6800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/RAWtcawtbUaBmPDAW0que_s9/site/",
-    "year": 19
-  },
-  {
-    "code": "ryc",
-    "name": "Rycerz",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_2_ryc/",
-    "rating": 6800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/8ysq4JJXJ8Ol08M8cn36UmkM/site/",
-    "year": 31
-  },
-  {
-    "code": "pod",
-    "name": "Zadanie Podział królestwa",
-    "omowienie_url": null,
-    "rating": 6800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/a-E26wgLFqHZJv98qc9jQe2E/site/",
-    "year": 15
-  },
-  {
-    "code": "ukr*",
-    "name": "Ukryte drzewo",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_ukr/",
-    "rating": 6800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/_RHi9wOdNMRwWpB0piclsoL0/site/",
-    "year": 33
-  },
-  {
-    "code": "szp",
-    "name": "Szpiedzy",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4Gg0Z5las1xGQuKdkm77Kzvh/site/",
-    "year": 32
-  },
-  {
-    "code": "zos",
-    "name": "Zadanie Zosia",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Igfr_XfXWhPW-td_1TuZvWm1/site/",
-    "year": 13
-  },
-  {
-    "code": "las",
-    "name": "Laser",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/50NNSYZSygWhYhYv77iwZYP7/site/",
-    "year": 20
-  },
-  {
-    "code": "wys*",
-    "name": "Wyspy na trójkątnej sieci",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/KrDYc6Wu8OK_pwfh9EKVkrr7/site/",
-    "year": 16
-  },
-  {
-    "code": "ork",
-    "name": "Zadanie Orka",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/KLuOAAmU_h7SoX2qtgmAwXV2/site/",
-    "year": 13
-  },
-  {
-    "code": "wie",
-    "name": "Wielomian",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_wie/",
-    "rating": 6700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/9JvSAnyf5d1FlPAEXEdUAtCz/site/",
-    "year": 25
-  },
-  {
-    "code": "nie",
-    "name": "Niebanalne podróże",
-    "omowienie_url": null,
-    "rating": 6700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/YY6-3ua-C1rt7q-97laWc0UP/site/",
-    "year": 23
-  },
-  {
-    "code": "prz",
-    "name": "Przechadzka Bajtusia",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/IYh7QVxUYwFMci3pSbYuCgA7/site/",
-    "year": 16
-  },
-  {
-    "code": "wyk",
-    "name": "Zadanie Wykres",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/B_vttDAkEdLGRjWYO2JvR0Sr/site/",
-    "year": 18
-  },
-  {
-    "code": "lyz",
-    "name": "Zadanie Łyżwy",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/kadKFW3YScAMW8o20u0BctQh/site/",
-    "year": 16
-  },
-  {
-    "code": "pan",
-    "name": "Zadanie Panele słoneczne",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/hzKdkq0maus68ExIKeHyERTJ/site/",
-    "year": 21
-  },
-  {
-    "code": "zal",
-    "name": "Zadanie Załadunek",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/tbAODT0mS1ZwmNfteVw6W8JZ/site/",
-    "year": 21
-  },
-  {
-    "code": "rem",
-    "name": "Remont",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_rem/",
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/xNjwUvwdHQoQTFBrmyG8vD1O/site/",
-    "year": 26
-  },
-  {
-    "code": "wyc",
-    "name": "Zadanie Wycieczki",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/zKf5Ua8okcS0jngsrTgKVM9L/site/",
-    "year": 22
-  },
-  {
-    "code": "hur",
-    "name": "Zadanie Hurtownia",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/hbT9J8hl2Xw1zWGJBsXN9aic/site/",
-    "year": 19
-  },
-  {
-    "code": "ddl",
-    "name": "Dwa długie lizaki",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_ddl/",
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Kmofhbw9cTx06gSZg-C5MiBU/site/",
-    "year": 25
-  },
-  {
-    "code": "dyn*",
-    "name": "Zadanie Dynamit",
-    "omowienie_url": null,
-    "rating": 6600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/JaAJ5t9WezcTv8GcwGAqAW_6/site/",
-    "year": 18
-  },
-  {
-    "code": "kos",
-    "name": "Zadanie Kości",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/8OrJo8TOlY9pynt7Tr9jMzzW/site/",
-    "year": 12
-  },
-  {
-    "code": "tom",
-    "name": "Tomik poezji",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_2_tom/",
-    "rating": 6500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Hhip15j-8Ro2dOb_4oB98C-G/site/",
-    "year": 25
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_ste/"
   },
   {
     "code": "ins",
-    "name": "Zadanie Inspekcja",
-    "omowienie_url": null,
-    "rating": 6500,
+    "stage": 2,
+    "year": 20,
+    "rating": 7500,
+    "name": "Zadanie Inspektor",
+    "url": "https://szkopul.edu.pl/problemset/problem/gU6QAKBXCu73bdEK3pc4m9u1/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zap",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/bLHHUzy1-byoiJSbilgpI6Dc/site/",
-    "year": 18
+    "year": 24,
+    "rating": 7500,
+    "name": "Zapiekanki",
+    "url": "https://szkopul.edu.pl/problemset/problem/w-dbshXVyRol4LIT9jeP-bNn/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_zap/"
   },
   {
-    "code": "klu",
-    "name": "Klubowicze",
-    "omowienie_url": null,
-    "rating": 6500,
+    "code": "rze",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/3Kqkgeapr-W-MBprNjUDGICL/site/",
-    "year": 23
-  },
-  {
-    "code": "dwu",
-    "name": "Zadanie Dwuszereg",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/TcT3eHfPGmUV2NmvzqyvVn9e/site/",
-    "year": 12
-  },
-  {
-    "code": "tak",
-    "name": "Taksówki",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_tak/",
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/pxbqUTPy3IuPDul9FdT2_Sth/site/",
-    "year": 25
-  },
-  {
-    "code": "gaz",
-    "name": "Zadanie Gazociągi",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/dPgIN7IwQ8JfKdyk3zTpUMiu/site/",
-    "year": 14
-  },
-  {
-    "code": "drw",
-    "name": "Drwale",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_2_drw/",
-    "rating": 6500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/fh8k3DcWsZB3OwD8rSLJw7SQ/site/",
-    "year": 30
-  },
-  {
-    "code": "lis",
-    "name": "Zadanie Listonosz",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/nsSLrY6UH0E6VMOb3k5kOAtO/site/",
-    "year": 13
-  },
-  {
-    "code": "owc",
-    "name": "Zadanie Owce",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ZJVIyol5_xl_W3I8dFikC_5F/site/",
-    "year": 17
-  },
-  {
-    "code": "est",
-    "name": "Zadanie Estetyczny tekst",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/WPdj4dv7QzWPuqWA9FJi55k5/site/",
-    "year": 13
-  },
-  {
-    "code": "doo",
-    "name": "Zadanie Dookoła świata",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/hogW-qBD1uDPGDS4jTohYMwc/site/",
-    "year": 21
-  },
-  {
-    "code": "mod",
-    "name": "Zadanie Modernizacja autostrady",
-    "omowienie_url": null,
-    "rating": 6500,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/z0rincXf7fi157ycO_Sl0bCb/site/",
-    "year": 22
-  },
-  {
-    "code": "mon*",
-    "name": "Zadanie Monotoniczność",
-    "omowienie_url": null,
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/VKZkUdyICxgRgJFZ7qxob8JX/site/",
-    "year": 17
-  },
-  {
-    "code": "orn",
-    "name": "Ornitolog",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_orn/",
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/3QSA66sDeX0fi-Ry_gX1WXhy/site/",
-    "year": 26
-  },
-  {
-    "code": "naw",
-    "name": "Nawiasowania",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_naw/",
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/YmEnXY44jxuLdZPFrhWOfOQi/site/",
-    "year": 28
-  },
-  {
-    "code": "poc",
-    "name": "Zadanie Pociągi",
-    "omowienie_url": null,
-    "rating": 6400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_aNlLfqZBTY6FRf2_IGScTLn/site/",
-    "year": 15
-  },
-  {
-    "code": "sum",
-    "name": "Suma cyfr",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_2_sum/",
-    "rating": 6400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Ng815bt4Fko9lj2-l7eVl3Aw/site/",
-    "year": 24
-  },
-  {
-    "code": "gdz",
-    "name": "Gdzie jest jedynka?",
-    "omowienie_url": null,
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/2TMZ0x-MC86QBBwLrqDfUVVd/site/",
-    "year": 20
-  },
-  {
-    "code": "rzb",
-    "name": "Rozbudowa",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_rzb/",
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/site/",
-    "year": 33
-  },
-  {
-    "code": "mis",
-    "name": "Zadanie Misie",
-    "omowienie_url": null,
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/rjT2toimgFwJAHEb_-Lm75qm/site/",
-    "year": 13
-  },
-  {
-    "code": "sza",
-    "name": "Szablon 2",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_sza/",
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4GJfmOVwv_koH74nf7IV3lr9/site/",
-    "year": 29
-  },
-  {
-    "code": "lic",
-    "name": "Licytacja",
-    "omowienie_url": null,
-    "rating": 6400,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/deIZtcberd8cAXH64zlIq0wC/site/",
-    "year": 19
-  },
-  {
-    "code": "spo",
-    "name": "Spotkanie na Bajhattanie",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_2_spo/",
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Nj5KslMblkAfffMZtJPVBjxl/site/",
-    "year": 33
-  },
-  {
-    "code": "sko",
-    "name": "Skoczek",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_3_sko/",
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/-QD3vIxFVPowQFPWpfD8AWS7/site/",
-    "year": 30
-  },
-  {
-    "code": "odw",
-    "name": "Zadanie Odważniki",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/h_QPStxSmfEHuL2h_I5Qpa29/site/",
-    "year": 14
-  },
-  {
-    "code": "imp*",
-    "name": "Impreza krasnali 2",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/2ZKQK-DbGaGSH4NAOY36o93L/site/",
-    "year": 29
-  },
-  {
-    "code": "blo*",
-    "name": "Zadanie Blokada",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/JkT6CwdepjCQnJ9c6CwxHolZ/site/",
-    "year": 15
-  },
-  {
-    "code": "wie",
-    "name": "Wielki Upadek",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_2_wie/",
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/1asri4nHTSmINAOKJ-iUZf6f/site/",
-    "year": 27
-  },
-  {
-    "code": "aut",
-    "name": "Zadanie Autobus",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/YBrY12KT6hTbgYrqwXhH3soW/site/",
-    "year": 12
-  },
-  {
-    "code": "wie*",
-    "name": "Zadanie Wiedźmak",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/LpgPj1kMBd1aIsADYqkUQf2U/site/",
-    "year": 16
-  },
-  {
-    "code": "pat",
-    "name": "Zadanie Patyczki",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/iqmKYlJL1Oz_sPCgi1BLqKRx/site/",
-    "year": 18
-  },
-  {
-    "code": "piw",
-    "name": "Przyjaciele i wrogowie",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/SSCZFOeuhe8_DNgsgFo9moDz/site/",
-    "year": 32
-  },
-  {
-    "code": "sta",
-    "name": "Zadanie Stacja",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/7Pd1uIyue3oHambW1v-ADJDN/site/",
-    "year": 15
-  },
-  {
-    "code": "dlu",
-    "name": "Długie podróże",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_dlu/",
-    "rating": 6300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/QHh99tBu4p9FMsFohv4da7S7/site/",
-    "year": 26
-  },
-  {
-    "code": "drz",
-    "name": "Drzewo genealogiczne",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_2_drz/",
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/0I18dLrp40xsAiQ-qMLmX-jP/site/",
-    "year": 32
-  },
-  {
-    "code": "pus",
-    "name": "Zadanie Pustynia",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_PLjXEFyR0XMBQ-kZ1k_GgHE/site/",
-    "year": 22
-  },
-  {
-    "code": "wsp",
-    "name": "Wspinaczka",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wsp/",
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/dqDbPTjXtS9KK9xXHD4qAiie/site/",
-    "year": 30
-  },
-  {
-    "code": "mos*",
-    "name": "Zadanie Most",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/QOI_596ZIIk4CbamVRXVvbAI/site/",
-    "year": 11
-  },
-  {
-    "code": "zam",
-    "name": "Zamek",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_2_zam/",
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/7Lmwi_qxvuplTPlhRuci1UBt/site/",
-    "year": 24
-  },
-  {
-    "code": "ark",
-    "name": "Arkanoid",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/O730xgZEVynTWBmscBinhMbD/site/",
-    "year": 23
-  },
-  {
-    "code": "pow",
-    "name": "Zadanie Powódź",
-    "omowienie_url": null,
-    "rating": 6300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/YRNDuAjf8bbh4zv40WLnreDO/site/",
-    "year": 14
-  },
-  {
-    "code": "sza",
-    "name": "Zadanie Szatnia",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/E_UP8if3dQ6IUlFNsD1CQOdy/site/",
-    "year": 19
-  },
-  {
-    "code": "kon",
-    "name": "Konduktor",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_2_kon/",
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/lbADmW7d353d0F0iw4kXTjsl/site/",
-    "year": 25
-  },
-  {
-    "code": "okr",
-    "name": "Zadanie Okropny wiersz",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/h9erYqBkPcC8KtSvLhMzhgjw/site/",
-    "year": 19
-  },
-  {
-    "code": "rot",
-    "name": "Rotacje na drzewie",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/OELzSaMp2K7WAgCzcYYaKI1b/site/",
-    "year": 18
-  },
-  {
-    "code": "trz*",
-    "name": "Trzy wieże 2",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_trz/",
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/VAWioeFeAgo2s3xeUQAd_amg/site/",
-    "year": 25
-  },
-  {
-    "code": "age",
-    "name": "Agenci",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_2_age/",
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/weKRWGa1NgLNHT1WLDo5ohuH/site/",
-    "year": 29
-  },
-  {
-    "code": "cia",
-    "name": "Ciąg binarny",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_2_cia/",
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/q6f5K7O79TpYR7yuZVrQpy_d/site/",
-    "year": 31
-  },
-  {
-    "code": "hyd",
-    "name": "Hydrorozgrywka",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/y9HM1ctDU8V8xLMRUYACDIRs/site/",
-    "year": 23
-  },
-  {
-    "code": "dwa*",
-    "name": "Dwa pionki",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_dwa/",
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/vl-wrtcyzmOumStUcnXGiQTm/site/",
-    "year": 25
-  },
-  {
-    "code": "sza",
-    "name": "Zadanie Szablon",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/a3IarwgOdubufXQ89OsQz3v_/site/",
-    "year": 12
-  },
-  {
-    "code": "tab",
-    "name": "Zadanie Tablice",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/_i0PmDyArk7mCW0eUJJzEVOA/site/",
-    "year": 16
-  },
-  {
-    "code": "waz",
-    "name": "Zadanie Wąż",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/QAgI7JLH5V0TTGSBW9hCjGPz/site/",
-    "year": 21
-  },
-  {
-    "code": "bbb",
-    "name": "Zadanie BBB",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/GaSxd7JWqK-Ukr7EDxAaJLAg/site/",
-    "year": 15
-  },
-  {
-    "code": "wyb",
-    "name": "Wybredny Bajtazar",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_wyb/",
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/n986eRgmdL0DsqT2Hn5aFDRs/site/",
-    "year": 29
-  },
-  {
-    "code": "kur",
-    "name": "Zadanie Kurs szybkiego czytania",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/vX48bEW0i5IRszoCOP_f78Dc/site/",
-    "year": 22
-  },
-  {
-    "code": "gra*",
-    "name": "Zadanie Gra Tower Defense",
-    "omowienie_url": null,
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/OuZMUi4nBcPXMIOr10Z-JGsG/site/",
-    "year": 20
-  },
-  {
-    "code": "zja",
-    "name": "Zjazd obieżyświatów",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_zja/",
-    "rating": 6200,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/bS_effBgQtuS7NXJA_dn7Ogm/site/",
-    "year": 26
-  },
-  {
-    "code": "kom",
-    "name": "Liczby kompletne",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_3_kom/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/GfNdWdsmfgHxoByl0ETuZW9c/site/",
-    "year": 25
-  },
-  {
-    "code": "wir*",
-    "name": "Wirus",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wir/",
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/c9kbLOJVLHiQDcmiNo8Pa4w6/site/",
-    "year": 30
-  },
-  {
-    "code": "gra",
-    "name": "Gra w dzielniki",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_gra/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/k4iPPyQbhkKRE3kLi6zjUbWz/site/",
-    "year": 26
-  },
-  {
-    "code": "wca",
-    "name": "Wcale nie Nim",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/M5CruI5eCu8elnNFHuiXBrvV/site/",
-    "year": 23
-  },
-  {
-    "code": "des",
-    "name": "Deszcze meteorów",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_3_des/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/site/",
-    "year": 33
-  },
-  {
-    "code": "wag",
-    "name": "Waga",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_wag/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/dd4KmATYng1s8UbSvaXmqlHX/site/",
-    "year": 29
-  },
-  {
-    "code": "mid",
-    "name": "Midas",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_3_mid/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/wrTmzO9-dzEbLtsRUCdMV2_W/site/",
-    "year": 24
-  },
-  {
-    "code": "pos",
-    "name": "Posłaniec",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Mk-9GNDtSal6h_8T4n9Ezq9M/site/",
-    "year": 23
-  },
-  {
-    "code": "tur",
-    "name": "Zadanie Turniej",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ri4yM2hhYsgA4mo79cLwyLg9/site/",
-    "year": 11
-  },
-  {
-    "code": "lot*",
-    "name": "Zadanie Lot na Marsa",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Pkrgm_f8O21tkD-WlEFd1VB5/site/",
-    "year": 12
-  },
-  {
-    "code": "odw*",
-    "name": "Zadanie Odwiedziny",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Mlar--JvS1gThazr04pNorHN/site/",
-    "year": 22
-  },
-  {
-    "code": "dro",
-    "name": "Droga do domu",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_dro/",
-    "rating": 6100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/ZfS_tobZ_7xdR6D5s6Tegur3/site/",
-    "year": 28
-  },
-  {
-    "code": "czw",
-    "name": "Drzewo czwórkowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_2_czw/",
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/GcP-wwgKv1HiCzuFRKE6n7-U/site/",
-    "year": 27
-  },
-  {
-    "code": "sza",
-    "name": "Szablon Bajtogrodu",
-    "omowienie_url": null,
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/y-mTVYClxMJcgMhUnHaUqPPq/site/",
-    "year": 28
-  },
-  {
-    "code": "kon",
-    "name": "Konkurs tańca towarzyskiego",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_2_kon/",
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/TEuljz3gsotYQRUKdlEZZr1G/site/",
-    "year": 29
-  },
-  {
-    "code": "prz*",
-    "name": "Przelewy",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_2_prz/",
-    "rating": 6100,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/o4N9I1hFMnpCUm0sjmIEYx_2/site/",
-    "year": 25
-  },
-  {
-    "code": "les",
-    "name": "Les Biterables",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_les/",
-    "rating": 6000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/Lpz563_ATiESIrNZxiT5bwIx/site/",
-    "year": 28
-  },
-  {
-    "code": "tru",
-    "name": "Trudny dylemat przedszkolanina",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_2_tru/",
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/iJJmCcYiYpjxJP682ai0jToE/site/",
-    "year": 27
-  },
-  {
-    "code": "glo",
-    "name": "Głosowanie",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_glo/",
-    "rating": 6000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/BM4yZ7Mo9yZtUdXxVdZAkAjs/site/",
-    "year": 29
-  },
-  {
-    "code": "wyj",
-    "name": "Wyjścia ewakuacyjne",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_3_wyj/",
-    "rating": 6000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/89019WebQziwBUs7fTVV_lrA/site/",
-    "year": 31
-  },
-  {
-    "code": "tel",
-    "name": "Zadanie Teleporty",
-    "omowienie_url": null,
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/unYhfsxoVEsb1O89HLtzjWc5/site/",
-    "year": 17
-  },
-  {
-    "code": "tet",
-    "name": "Zadanie Tetris Attack",
-    "omowienie_url": null,
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/noPY-IL0vsAi2TiXF-v2f5Br/site/",
-    "year": 14
-  },
-  {
-    "code": "far*",
-    "name": "Zadanie FarmerCraft",
-    "omowienie_url": null,
-    "rating": 6000,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/vxIJvdKsTWZup9JYnSgRZPT3/site/",
-    "year": 21
-  },
-  {
-    "code": "met",
-    "name": "Zadanie Metro",
-    "omowienie_url": null,
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/iho4pUEITa4G4NJDKU1-8z8g/site/",
-    "year": 13
-  },
-  {
-    "code": "gra",
-    "name": "Gra w kolorowanie",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_2_gra/",
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/BefzQSkyOOBhuycp8gvD8XdG/site/",
-    "year": 30
-  },
-  {
-    "code": "sss*",
-    "name": "Sekretna siatka szpiegowska",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_2_sss/",
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/M5EPzVfvAKwnN31w8f50oiQ9/site/",
-    "year": 32
-  },
-  {
-    "code": "por",
-    "name": "Porządki",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_2_por/",
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/QKm1pMst03HaHH8jB3defHTE/site/",
-    "year": 32
-  },
-  {
-    "code": "sup",
-    "name": "Zadanie Superkomputer",
-    "omowienie_url": null,
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/e9vyycMN_DMDnRVsNpTUcH5K/site/",
-    "year": 21
-  },
-  {
-    "code": "wag",
-    "name": "Wagony",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wag/",
-    "rating": 6000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/UtJx9fM6UT2oxXFenSPjiz5C/site/",
-    "year": 30
-  },
-  {
-    "code": "raj",
-    "name": "Zadanie Rajd",
-    "omowienie_url": null,
-    "rating": 5900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/orur2kPvWQR0LzMXXoP6pCat/site/",
-    "year": 21
-  },
-  {
-    "code": "prz",
-    "name": "Zadanie Przeprawa",
-    "omowienie_url": null,
-    "rating": 5900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/cl0MovxJD54oTjw1ZcyMPO95/site/",
-    "year": 11
-  },
-  {
-    "code": "smi",
-    "name": "Śmieci",
-    "omowienie_url": null,
-    "rating": 5900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_xzIYb_M_gtd4Vz7x_nvrRE6/site/",
-    "year": 18
-  },
-  {
-    "code": "kol",
-    "name": "Kolekcjoner Bajtemonów",
-    "omowienie_url": null,
-    "rating": 5900,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/i_8o_TvZ2QA9MWo4h1PglK0H/site/",
-    "year": 22
-  },
-  {
-    "code": "sum",
-    "name": "Suma liczb pierwszych",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_sum/",
-    "rating": 5800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/8brtPux-IyytS6rOoOR1cJTL/site/",
-    "year": 28
-  },
-  {
-    "code": "zab",
-    "name": "Zadanie Żabka",
-    "omowienie_url": null,
-    "rating": 5800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/VdGoo4AEt68ZDztfDsJ34iiP/site/",
-    "year": 17
-  },
-  {
-    "code": "kol*",
-    "name": "Kolekcjoner Bajtemonów 2",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_3_kol/",
-    "rating": 5800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/yI8VISW680r7ktJAPvA5QPkl/site/",
-    "year": 28
-  },
-  {
-    "code": "pil",
-    "name": "Zadanie Piloci",
-    "omowienie_url": null,
-    "rating": 5800,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/4ZH1h7Wr18Yb7B0L7ym_Km0L/site/",
-    "year": 17
-  },
-  {
-    "code": "cyk",
-    "name": "Przesunięcie cykliczne",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_2_cyk/",
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/e86SVYtB-4G3yVTFi2unCZWa/site/",
-    "year": 26
-  },
-  {
-    "code": "zaw*",
-    "name": "Zawody sportowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_2_zaw/",
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/fYzoFHo_2JRG4FQSt5UPRpn5/site/",
-    "year": 24
-  },
-  {
-    "code": "cho",
-    "name": "Zadanie Chomiki",
-    "omowienie_url": null,
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/mLv0a_y18C5vj5J6jFK2gbwr/site/",
-    "year": 17
-  },
-  {
-    "code": "tel*",
-    "name": "Telefony",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_2_tel/",
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/sKQFffb5Tfi4po8H_iA7dJtI/site/",
-    "year": 31
-  },
-  {
-    "code": "bra",
-    "name": "Zadanie Bramki",
-    "omowienie_url": null,
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/bfCV-HV_B0k8ol9sHwtwRRFV/site/",
-    "year": 11
-  },
-  {
-    "code": "naj",
-    "name": "Zadanie Najazd",
-    "omowienie_url": null,
-    "rating": 5800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ifGPlMtR2muaLl-03rmGj6T8/site/",
-    "year": 13
-  },
-  {
-    "code": "pod",
-    "name": "Zadanie Podział naszyjnika",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/SbvfueoDtZe2DQFHrywTIakc/site/",
-    "year": 22
-  },
-  {
-    "code": "zaj",
-    "name": "Zająknięcia",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Orc2Z7ti1xLaUUQDT1a6RGR5/site/",
-    "year": 23
-  },
-  {
-    "code": "maf",
-    "name": "Zadanie Mafia",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/l_GoAC3y67fth8byuOouzIsu/site/",
-    "year": 15
-  },
-  {
-    "code": "arm*",
-    "name": "Armia klonów",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_2_arm/",
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/gxeCvLD1xW1t-Y33bbC0n3wZ/site/",
-    "year": 29
-  },
-  {
-    "code": "lan",
-    "name": "Zadanie Łańcuch kolorowy",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/MAWN1VdLdXO29VvrVYuYxQyw/site/",
-    "year": 20
-  },
-  {
-    "code": "kol",
-    "name": "Kolacje",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_2_kol/",
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/CACYTyPO4YJxyZzNumr0zr5e/site/",
-    "year": 26
-  },
-  {
-    "code": "mro",
-    "name": "Zadanie Mrowisko",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/J5f8YHtUsaMdtOdfx0QoHKe0/site/",
-    "year": 21
-  },
-  {
-    "code": "kon*",
-    "name": "Kontrwywiad",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_2_kon/",
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/IdNBiHtkms48GdnUVsFb51Xz/site/",
-    "year": 33
-  },
-  {
-    "code": "met*",
-    "name": "Metro",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_met/",
-    "rating": 5700,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/hxMnCQMERV9OY1QwAdEXxQFy/site/",
-    "year": 26
-  },
-  {
-    "code": "kon",
-    "name": "Zadanie Konduktor",
-    "omowienie_url": null,
-    "rating": 5700,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/PSqCh5o1-Gyl1WaQSGXjxkZN/site/",
-    "year": 16
-  },
-  {
-    "code": "zdj",
-    "name": "Zdjęcia krasnali",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_2_zdj/",
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/GfCNwxdYubiS1Nlnb_h7VkJW/site/",
-    "year": 28
-  },
-  {
-    "code": "log*",
-    "name": "Zadanie Logistyka",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ShrCwRqlzMKLBb269GkVbWg_/site/",
-    "year": 22
-  },
-  {
-    "code": "meg",
-    "name": "Zadanie Megalopolis",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/R6kgLB2Xz3fsLFYKA-4P9fzp/site/",
-    "year": 14
-  },
-  {
-    "code": "baj",
-    "name": "Zadanie Bajtokomputer",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/3GXkVUEnWNZRn2C2VpX2uKmq/site/",
-    "year": 20
-  },
-  {
-    "code": "swi*",
-    "name": "Świąteczny łańcuch",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/cSa80AKpjHR8FlWE4BCpLGT3/site/",
-    "year": 23
+    "year": 29,
+    "rating": 7500,
+    "name": "Rzeki",
+    "url": "https://szkopul.edu.pl/problemset/problem/KxrjYJ-gIqnT7k6iL3aF-g3t/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_rze/"
   },
   {
     "code": "pra",
-    "name": "Pracowity Jaś",
-    "omowienie_url": null,
-    "rating": 5600,
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/_cVmDXXn2TjF0dF1rW6eazA0/site/",
-    "year": 23
+    "year": 12,
+    "rating": 7400,
+    "name": "Zadanie Prawoskr\u0119tny wielb\u0142\u0105d",
+    "url": "https://szkopul.edu.pl/problemset/problem/Ycgy3PbuMUIf8Cz2RdFpRCe4/site/",
+    "omowienie_url": null
   },
   {
-    "code": "sum",
-    "name": "Zadanie Sumy Fibonacciego",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_GoRDDGH89PXymI3w4xr0WeV/site/",
-    "year": 12
-  },
-  {
-    "code": "wak*",
-    "name": "Wakacje Bajtazara",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_2_wak/",
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/pXcijJbDyC_jRAjkoxBH9sCO/site/",
-    "year": 27
-  },
-  {
-    "code": "dro",
-    "name": "Drogi zmiennokierunkowe",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/9TaxfuNdAv2FPpQ6PeB-vlti/site/",
-    "year": 23
-  },
-  {
-    "code": "gra",
-    "name": "Zadanie Gra w minima",
-    "omowienie_url": null,
-    "rating": 5600,
+    "code": "per",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/zGq2aLbEYfP96wuSl8SSYSGs/site/",
-    "year": 17
+    "year": 15,
+    "rating": 7400,
+    "name": "Zadanie Permutacja",
+    "url": "https://szkopul.edu.pl/problemset/problem/YQSokeBN7xK7z8KccTxjfeDk/site/",
+    "omowienie_url": null
   },
   {
-    "code": "ple",
-    "name": "Pakowanie plecaka",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_2_ple/",
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/LRxIzCCc5Nn4UvWV514zro4a/site/",
-    "year": 28
-  },
-  {
-    "code": "ana",
-    "name": "Podział na anagramy",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_2_ana/",
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/147B4xwesQFef6eQCa0daM_t/site/",
-    "year": 32
-  },
-  {
-    "code": "trz",
-    "name": "Zadanie Trzy Wieże",
-    "omowienie_url": null,
-    "rating": 5600,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Grfouq9u3g_TYktFXO2sNjCU/site/",
-    "year": 22
-  },
-  {
-    "code": "wil",
-    "name": "Zadanie Wilcze doły",
-    "omowienie_url": null,
-    "rating": 5600,
+    "code": "bez",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/07Q0fFk7fU2TmGr6wpPeDCZj/site/",
-    "year": 22
+    "year": 19,
+    "rating": 7300,
+    "name": "Bezpiecze\u0144stwo minimalistyczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/aSbIC_LB4H-CGMYPEVue5jFw/site/",
+    "omowienie_url": null
   },
   {
-    "code": "kon",
-    "name": "Konewka",
-    "omowienie_url": null,
-    "rating": 5500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_QmEe3QujrdvoUaXdnKGIc2I/site/",
-    "year": 20
+    "code": "sie",
+    "stage": 3,
+    "year": 30,
+    "rating": 7300,
+    "name": "Siec spolecznosciowa",
+    "url": "https://szkopul.edu.pl/problemset/problem/WXee5tUX6rqsi-SHbap30_oV/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_sie/"
   },
   {
-    "code": "gra",
-    "name": "Zadanie Gra",
-    "omowienie_url": null,
-    "rating": 5500,
+    "code": "gob",
     "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/n-nVHgHyiFCIDsAF_bhQbERH/site/",
-    "year": 11
+    "year": 20,
+    "rating": 7300,
+    "name": "Zadanie Gobeliny",
+    "url": "https://szkopul.edu.pl/problemset/problem/ET8hwff-zMJ9sm1GsnKlRl3i/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "okr",
+    "stage": 3,
+    "year": 18,
+    "rating": 7300,
+    "name": "Zadanie Okresowo\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/FoRguPpW1-czheh8UD_LniGy/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wsc",
+    "stage": 3,
+    "year": 11,
+    "rating": 7300,
+    "name": "Zadanie Wsch\u00f3d-Zach\u00f3d",
+    "url": "https://szkopul.edu.pl/problemset/problem/-Y8_7SoJ1a_l2Z5fBEgT71Fw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pal",
+    "stage": 3,
+    "year": 13,
+    "rating": 7200,
+    "name": "Palindromy",
+    "url": "https://szkopul.edu.pl/problemset/problem/HZe8i5clz3sEyDRgoC0sYTaH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "red",
+    "stage": 3,
+    "year": 32,
+    "rating": 7200,
+    "name": "Redukcja po\u0142\u0105cze\u0144",
+    "url": "https://szkopul.edu.pl/problemset/problem/8nZ0jURcTr-O3V0ASzQJOCpy/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zga*",
+    "stage": 3,
+    "year": 11,
+    "rating": 7200,
+    "name": "Zgadywanka",
+    "url": "https://szkopul.edu.pl/problemset/problem/OxEZy63ZXslDLW5aPw6XSch2/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mos",
+    "stage": 3,
+    "year": 17,
+    "rating": 7200,
+    "name": "Zadanie Mosty",
+    "url": "https://szkopul.edu.pl/problemset/problem/BKM4bb6_C3OZsScdRxzaed8N/site/",
+    "omowienie_url": null
   },
   {
     "code": "wys",
-    "name": "Wyścigi",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_3_wys/",
-    "rating": 5500,
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/S8phA644ooC9arh6FhXzvbiH/site/",
-    "year": 26
+    "year": 16,
+    "rating": 7200,
+    "name": "Zadanie Wyspy",
+    "url": "https://szkopul.edu.pl/problemset/problem/wPNHEHvCW-eLTl0dHA35gXfH/site/",
+    "omowienie_url": null
   },
   {
-    "code": "bom",
-    "name": "Bomberman",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_2_bom/",
-    "rating": 5500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/MfTrGDTrlrVX21vwwhgsjaLv/site/",
-    "year": 29
-  },
-  {
-    "code": "roz",
-    "name": "Różnica",
-    "omowienie_url": null,
-    "rating": 5500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ElDZtvfzCl9Sj2lC1sAKG0dU/site/",
-    "year": 18
-  },
-  {
-    "code": "luk",
-    "name": "Zadanie Łuk triumfalny",
-    "omowienie_url": null,
-    "rating": 5500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/jgCcEjQu3kdpM4BmxA6GujfX/site/",
-    "year": 20
-  },
-  {
-    "code": "rpk",
-    "name": "Rozwiązanie pokojowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_rpk/",
-    "rating": 5500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/WeC3HofRF1EkrFRGviKlB2az/site/",
-    "year": 33
-  },
-  {
-    "code": "zyw",
-    "name": "Żywopłot",
-    "omowienie_url": null,
-    "rating": 5500,
+    "code": "lam*",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/dABzva_j1-BvzKMsyxkuRoue/site/",
-    "year": 23
+    "year": 15,
+    "rating": 7200,
+    "name": "Zadanie Lampki",
+    "url": "https://szkopul.edu.pl/problemset/problem/SGVBRKdEJIMlqRk0S_saThBw/site/",
+    "omowienie_url": null
   },
   {
-    "code": "prz",
-    "name": "Zadanie Przyspieszenie algorytmu",
-    "omowienie_url": null,
-    "rating": 5500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/7eeXpvQc5tZR6a1tnFr48dy_/site/",
-    "year": 16
-  },
-  {
-    "code": "tem",
-    "name": "Temperatura",
-    "omowienie_url": null,
-    "rating": 5500,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/6sGsrkO-SrmtogJ7u3RIOj3f/site/",
-    "year": 18
-  },
-  {
-    "code": "arc",
-    "name": "Architekci",
-    "omowienie_url": null,
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/UUJOY-zNg3myEsDzzBmvdMKT/site/",
-    "year": 16
-  },
-  {
-    "code": "lic",
-    "name": "Liczniki",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_2_lic/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/9Xg3SiF9DZ-Xn65OWbu9B42J/site/",
-    "year": 31
-  },
-  {
-    "code": "kar*",
-    "name": "Zadanie Karty",
-    "omowienie_url": null,
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/EHW4BOJee7VD-R9MaDAokZ6O/site/",
-    "year": 21
-  },
-  {
-    "code": "dwu",
-    "name": "Dwukolorowe drzewo",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_2_dwu/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/8AZqLg3upOMpqfRyarndoGwY/site/",
-    "year": 33
-  },
-  {
-    "code": "pro*",
-    "name": "Projekt planszy",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_2_pro/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/tFYVKjavLmyczkxMH7WFewXe/site/",
-    "year": 28
-  },
-  {
-    "code": "roz*",
-    "name": "Rozliczenia",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_2_roz/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/7feyJYY7uz_g6iGLS_QPwJVG/site/",
-    "year": 26
-  },
-  {
-    "code": "klo",
-    "name": "Zadanie Klocki",
-    "omowienie_url": null,
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/wo13yRw8_nKGgEjCxpM_DlK_/site/",
-    "year": 17
-  },
-  {
-    "code": "kon",
-    "name": "Kontenery",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_2_kon/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/oNnWY6ZuzzhvG-jCmijiXkIk/site/",
-    "year": 24
-  },
-  {
-    "code": "poj",
-    "name": "Pojemniki",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_2_poj/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/_uloh99GgCTwxZ0LQVb33ys7/site/",
-    "year": 31
-  },
-  {
-    "code": "wyk",
-    "name": "Wykaz dróg",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_2_wyk/",
-    "rating": 5400,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/gXVOzwn9b8K6dXwGJMDCbqX_/site/",
-    "year": 33
-  },
-  {
-    "code": "ban",
-    "name": "Zadanie Banknoty",
-    "omowienie_url": null,
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/ucULQRwTgKsiCRWkf0t9GoqH/site/",
-    "year": 12
-  },
-  {
-    "code": "mor",
-    "name": "Zadanie Morskie opowieści",
-    "omowienie_url": null,
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/CfSEK4ACOcAPaAfX29Fp7Tud/site/",
-    "year": 20
-  },
-  {
-    "code": "row*",
-    "name": "Równoważne programy",
-    "omowienie_url": null,
-    "rating": 5300,
+    "code": "lap",
     "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/SlqBmJqSmy7cVbTMEIVt3kyp/site/",
-    "year": 23
-  },
-  {
-    "code": "grz*",
-    "name": "Zadanie Grzbiety i doliny",
-    "omowienie_url": null,
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/RKzLhsYuZBU0mnGt_kXeixFR/site/",
-    "year": 14
-  },
-  {
-    "code": "zer*",
-    "name": "Zera i jedynki",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_3_zer/",
-    "rating": 5300,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/O8s92dZUIyVOtzxC0mdMS-xf/site/",
-    "year": 29
-  },
-  {
-    "code": "pla",
-    "name": "Plażowicze",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_2_pla/",
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/mSKiDD4jrokeNO__pazg6BaF/site/",
-    "year": 28
-  },
-  {
-    "code": "bon",
-    "name": "Zadanie Bony",
-    "omowienie_url": null,
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/Y2sHfxzqdwT7qKzabT0fzmlB/site/",
-    "year": 19
-  },
-  {
-    "code": "tel",
-    "name": "Przekaźniki telekomunikacyjne",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_2_tel/",
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/GmAagCBetbskP0qiKlgVd-6A/site/",
-    "year": 25
-  },
-  {
-    "code": "cza",
-    "name": "Zadanie Czarnoksiężnicy okrągłego stołu",
-    "omowienie_url": null,
-    "rating": 5300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/fuTBSUcQ2U9sVPYJUDI4JwIe/site/",
-    "year": 22
-  },
-  {
-    "code": "str",
-    "name": "Strajki",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_2_str/",
-    "rating": 5300,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/lR_LabSUC2n7EMmDHpw-wk_b/site/",
-    "year": 24
-  },
-  {
-    "code": "pod",
-    "name": "Podciągi",
-    "omowienie_url": null,
-    "rating": 5200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/6YZi3T3LFlZYgr3oZ5iUOrRc/site/",
-    "year": 26
-  },
-  {
-    "code": "prz",
-    "name": "Przedszkole",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_1_prz/",
-    "rating": 5200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/owcaRjm1cAGxst32bd_-elx6/site/",
-    "year": 27
-  },
-  {
-    "code": "roz",
-    "name": "Zadanie Rozkład Fibonacciego",
-    "omowienie_url": null,
-    "rating": 5200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/w1QbhPufazp-sH6X-u4pTnNu/site/",
-    "year": 19
-  },
-  {
-    "code": "ant*",
-    "name": "Zadanie Antysymetria",
-    "omowienie_url": null,
-    "rating": 5200,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/kBgruExq9qEwLJY2oQIAFnnj/site/",
-    "year": 17
-  },
-  {
-    "code": "par",
-    "name": "Parada",
-    "omowienie_url": null,
-    "rating": 5100,
-    "stage": 3,
-    "url": "https://szkopul.edu.pl/problemset/problem/1QaUWE_ePAmitZjgAszOVD1U/site/",
-    "year": 23
-  },
-  {
-    "code": "atr",
-    "name": "Zadanie Atrakcje turystyczne",
-    "omowienie_url": null,
-    "rating": 5100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/TxxUBl3G5gr0q4jFuWQah3tr/site/",
-    "year": 14
-  },
-  {
-    "code": "szn",
-    "name": "Zadanie Sznurki",
-    "omowienie_url": null,
-    "rating": 5000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/NErcM2BwzuaZlcj9bIMblIXf/site/",
-    "year": 11
-  },
-  {
-    "code": "prz",
-    "name": "Zadanie Przestępcy",
-    "omowienie_url": null,
-    "rating": 5000,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/bobLSP2Wo3SQjakifBIQhXlq/site/",
-    "year": 21
-  },
-  {
-    "code": "dro",
-    "name": "Drogi rowerowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_2_dro/",
-    "rating": 4900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/aKKSmtjWTtDOEHDqnmQ3-eAA/site/",
-    "year": 25
-  },
-  {
-    "code": "pta",
-    "name": "Zadanie Ptaszek",
-    "omowienie_url": null,
-    "rating": 4900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/A3QYXKEiRLgKerciOwA_lbCD/site/",
-    "year": 21
-  },
-  {
-    "code": "gwi",
-    "name": "Gwiazdy",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_2_gwi/",
-    "rating": 4900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/vE94xK5yr-lSfcAMD3IKFd7F/site/",
-    "year": 26
-  },
-  {
-    "code": "kol",
-    "name": "Kolej",
-    "omowienie_url": null,
-    "rating": 4900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/TJVrS_hRC8W5Q6ZBW6mETAIm/site/",
-    "year": 17
-  },
-  {
-    "code": "tet",
-    "name": "Zadanie Tetris 3D",
-    "omowienie_url": null,
-    "rating": 4900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/D9aSwiadvncF890pdhV7jwrg/site/",
-    "year": 13
+    "year": 30,
+    "rating": 7200,
+    "name": "Laptopy",
+    "url": "https://szkopul.edu.pl/problemset/problem/L1i83aGCD9YRuZbt0NZqw6g3/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_lap/"
   },
   {
     "code": "pro",
-    "name": "Prognoza pogody",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_2_pro/",
-    "rating": 4900,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/up5Q4-UPi107yM0HUxKKoMno/site/",
-    "year": 33
+    "stage": 3,
+    "year": 18,
+    "rating": 7200,
+    "name": "Zadanie Konkurs programistyczny",
+    "url": "https://szkopul.edu.pl/problemset/problem/V5GPagFaNYlHkVBoXtHbbAxX/site/",
+    "omowienie_url": null
   },
   {
-    "code": "lic",
-    "name": "Liczby względnie pierwsze",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_2_lic/",
-    "rating": 4800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/kQ5ExYNkFhx3K2FvVuXAAbn4/site/",
-    "year": 29
-  },
-  {
-    "code": "tar",
-    "name": "Tartak",
-    "omowienie_url": null,
-    "rating": 4800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/oNQuV02p3aBcxWh_ESS1Wyhl/site/",
-    "year": 34
-  },
-  {
-    "code": "osi",
-    "name": "Osiedla",
-    "omowienie_url": "https://oi.edu.pl/l/oi26_2_osi/",
-    "rating": 4800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/nldsb4EW1YuZykBlf4lcZL1Y/site/",
-    "year": 26
-  },
-  {
-    "code": "mar",
-    "name": "Marudny Bajtazar",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_2_mar/",
-    "rating": 4800,
-    "stage": 2,
-    "url": "https://szkopul.edu.pl/problemset/problem/kvwWom2nxVBqipEfeiMtidn5/site/",
-    "year": 27
-  },
-  {
-    "code": "str",
-    "name": "Zadanie Straż pożarna",
-    "omowienie_url": null,
-    "rating": 4700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/OmAdBMdlHd5hRiajniHTQ_ay/site/",
-    "year": 16
-  },
-  {
-    "code": "gan",
-    "name": "Gang Biciaków",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_1_gan/",
-    "rating": 4700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/v7LhQdIK3z6mWSVH4I7F266w/site/",
-    "year": 28
-  },
-  {
-    "code": "nim",
-    "name": "Nim z utrudnieniem",
-    "omowienie_url": null,
-    "rating": 4700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/X6IwPa2H9FSd3Ly6bYp5t8Vu/site/",
-    "year": 23
-  },
-  {
-    "code": "nad",
-    "name": "Nadajniki",
-    "omowienie_url": null,
-    "rating": 4700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/sKmyIHBMNi9EV3WO6GQ4xoFt/site/",
-    "year": 23
-  },
-  {
-    "code": "rob",
-    "name": "Zadanie Robinson",
-    "omowienie_url": null,
-    "rating": 4600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/hVPYFmpMCIzEkFTlhhIjXh8x/site/",
-    "year": 15
-  },
-  {
-    "code": "stu",
-    "name": "Zadanie Studnia",
-    "omowienie_url": null,
-    "rating": 4600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/3oC6jWN7HZAUhEGLlHdF_ci2/site/",
-    "year": 19
-  },
-  {
-    "code": "cen",
-    "name": "Zadanie Cennik",
-    "omowienie_url": null,
-    "rating": 4600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/VhUz-fNNGqUZBRoF9lNSvXTH/site/",
-    "year": 20
-  },
-  {
-    "code": "naj",
-    "name": "Zadanie Najdzielniejszy dzielnik",
-    "omowienie_url": null,
-    "rating": 4500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/9G-lSeJl2QmOnKQprRR4ZJZv/site/",
-    "year": 17
-  },
-  {
-    "code": "gas",
-    "name": "Zadanie Gaśnice",
-    "omowienie_url": null,
-    "rating": 4400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/b6w9exQhg7_bIqOTUqj3cTGk/site/",
-    "year": 16
-  },
-  {
-    "code": "drz",
-    "name": "Drzewa",
-    "omowienie_url": null,
-    "rating": 4300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Tct-kFAFTSZv6u50PBByDUcd/site/",
-    "year": 14
-  },
-  {
-    "code": "nwd",
-    "name": "NWD",
-    "omowienie_url": null,
-    "rating": 4300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/gefe8WDdgpUnv1IX1WnYka1r/site/",
-    "year": 34
-  },
-  {
-    "code": "sat",
-    "name": "Satelity",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_1_sat/",
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/kYW97ajRnzxJTEiwcPC-zbmV/site/",
-    "year": 31
-  },
-  {
-    "code": "kor",
-    "name": "Korale",
-    "omowienie_url": null,
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/z8Vva6nazo2Cy3CF67kT6IWe/site/",
-    "year": 23
-  },
-  {
-    "code": "mul",
-    "name": "Zadanie Multidrink",
-    "omowienie_url": null,
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/qTyTcqB4JV8uG6paGHvWQ4j7/site/",
-    "year": 20
-  },
-  {
-    "code": "szk",
-    "name": "Szklana pułapka",
-    "omowienie_url": null,
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/G3047yb3rTWSSUUbu_r8Wutu/site/",
-    "year": 15
-  },
-  {
-    "code": "zap",
-    "name": "Zadanie Zapytania",
-    "omowienie_url": null,
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/jupOcVgvt8AHXiplqTsZiitW/site/",
-    "year": 14
-  },
-  {
-    "code": "zab",
-    "name": "Zadanie Żaby",
-    "omowienie_url": null,
-    "rating": 4200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/5hnEhBuzeaq8gh75EO6JLoaw/site/",
-    "year": 13
-  },
-  {
-    "code": "pun",
-    "name": "Zadanie Punkty",
-    "omowienie_url": null,
-    "rating": 4100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/wndbYci1lmy9chZeakAMM85N/site/",
-    "year": 12
-  },
-  {
-    "code": "odl",
-    "name": "Zadanie Odległość",
-    "omowienie_url": null,
-    "rating": 4100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/oK44vqt7NCKfz0ABHGh4gfAT/site/",
-    "year": 19
-  },
-  {
-    "code": "zbo",
-    "name": "Zboże",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_1_zbo/",
-    "rating": 4100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/mTIclw457_QBtRPC4pG2tgg7/site/",
-    "year": 30
-  },
-  {
-    "code": "nie",
-    "name": "Niedbałość",
-    "omowienie_url": null,
-    "rating": 4100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/PIWHXi6DUtOUJJ0Z2KFUCuYI/site/",
-    "year": 26
-  },
-  {
-    "code": "kon",
-    "name": "Zadanie Konspiracja",
-    "omowienie_url": null,
-    "rating": 4100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/-Q4lH1UCWU8G3YE94ez0AK30/site/",
-    "year": 18
-  },
-  {
-    "code": "pis",
-    "name": "Pisarze",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_1_pis/",
-    "rating": 4000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/v2Y2_UW56ENMcbwP22tkTb7a/site/",
-    "year": 27
+    "code": "pen",
+    "stage": 3,
+    "year": 19,
+    "rating": 7200,
+    "name": "Zadanie Pensje",
+    "url": "https://szkopul.edu.pl/problemset/problem/4nwnYqhu2gE6dB5aJUCiltnu/site/",
+    "omowienie_url": null
   },
   {
     "code": "tur",
-    "name": "Turysta",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_1_tur/",
-    "rating": 4000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/kqBM3UKWL-qlFiXIOxPXL35m/site/",
-    "year": 24
+    "stage": 3,
+    "year": 21,
+    "rating": 7200,
+    "name": "Turystyka",
+    "url": "https://szkopul.edu.pl/problemset/problem/QGvPmh3HPUW0aZHn6EZuV-l1/site/",
+    "omowienie_url": null
   },
   {
-    "code": "wyp",
-    "name": "Wyprzedzanie",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_1_wyp/",
-    "rating": 3900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/uYSQBbTHBiOOoTSIPGvYAjoZ/site/",
-    "year": 30
+    "code": "sej*",
+    "stage": 2,
+    "year": 18,
+    "rating": 7200,
+    "name": "Zadanie Sejf",
+    "url": "https://szkopul.edu.pl/problemset/problem/do4gu8HfvR9IPBcbemF9ygKT/site/",
+    "omowienie_url": null
   },
   {
-    "code": "roz",
-    "name": "Różnorodność",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_1_roz/",
-    "rating": 3900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/eHGwrk9xShVF-z_2f7K4Yyb_/site/",
-    "year": 25
+    "code": "kup",
+    "stage": 3,
+    "year": 15,
+    "rating": 7100,
+    "name": "Zadanie Kupno gruntu",
+    "url": "https://szkopul.edu.pl/problemset/problem/KUCDVoRoWc5kQbNZPUrY5eYO/site/",
+    "omowienie_url": null
   },
   {
-    "code": "pio",
-    "name": "Zadanie Piorunochron",
-    "omowienie_url": null,
-    "rating": 3800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/hzxAdvHhKxBD5duTnQYNiRwW/site/",
-    "year": 18
+    "code": "kuc",
+    "stage": 3,
+    "year": 24,
+    "rating": 7100,
+    "name": "Kucharz",
+    "url": "https://szkopul.edu.pl/problemset/problem/9NFtPM59qGWa7wdn570ifuP0/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_kuc/"
   },
   {
-    "code": "ukl",
-    "name": "Układanie kart",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_1_ukl/",
-    "rating": 3800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/K5Ias1qqQ4YUqHd8dj6GMPFl/site/",
-    "year": 29
+    "code": "pos",
+    "stage": 3,
+    "year": 16,
+    "rating": 7100,
+    "name": "Poszukiwania",
+    "url": "https://szkopul.edu.pl/problemset/problem/IA0ujQ8R_JJmiyM9GAdxxfun/site/",
+    "omowienie_url": null
   },
   {
-    "code": "bit",
-    "name": "Bitada",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_bit/",
-    "rating": 3800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/wOKsnzwNqHqXqiX6m3AkufgX/site/",
-    "year": 32
-  },
-  {
-    "code": "kin",
-    "name": "Zadanie Kinoman",
-    "omowienie_url": null,
-    "rating": 3700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/k-RYEjhwNTo_XdaCidXQUGMU/site/",
-    "year": 22
-  },
-  {
-    "code": "kor",
-    "name": "Zadanie Korale",
-    "omowienie_url": null,
-    "rating": 3700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/6x4-Pmy-UoyrQpi19NsAz6Rn/site/",
-    "year": 17
-  },
-  {
-    "code": "prz",
-    "name": "Zadanie Przekładanka",
-    "omowienie_url": null,
-    "rating": 3500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/n6S4y9QrbGqYUz64e2O-OV7D/site/",
-    "year": 18
-  },
-  {
-    "code": "prz",
-    "name": "Przyciski",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_1_prz/",
-    "rating": 3500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/eQ4z7Bnhqsl67nKb_NlISLNZ/site/",
-    "year": 31
-  },
-  {
-    "code": "biu",
-    "name": "Zadanie Biura",
-    "omowienie_url": null,
-    "rating": 3500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/9k-oNM_F-2na0A-IWrUtQ0I7/site/",
-    "year": 14
-  },
-  {
-    "code": "dru",
-    "name": "Druk",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_1_dru/",
-    "rating": 3500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/dezxXQ3SlwzbEWu-DGbPqPY9/site/",
-    "year": 29
-  },
-  {
-    "code": "kas",
-    "name": "Kasyno",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_kas/",
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ypg8JeDVvTf7vEUypRZ2LxiZ/site/",
-    "year": 32
-  },
-  {
-    "code": "pcb",
-    "name": "PCB",
-    "omowienie_url": null,
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/iMOhQnToi7TpLt2FBHIB0yuu/site/",
-    "year": 34
-  },
-  {
-    "code": "pro",
-    "name": "Zadanie Profesor Szu",
-    "omowienie_url": null,
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/mBGR2EV0zVOpK9nHSlOL0aNr/site/",
-    "year": 13
-  },
-  {
-    "code": "kwa",
-    "name": "Zadanie Kwadraty",
-    "omowienie_url": null,
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/VeQ6A1Xb8DUSlbUb8eQncsFX/site/",
-    "year": 22
-  },
-  {
-    "code": "kur",
-    "name": "Zadanie Kurierzy",
-    "omowienie_url": null,
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/u14-MJgItr5hoHh2c0EBzDmS/site/",
-    "year": 21
-  },
-  {
-    "code": "ran",
-    "name": "Zadanie Randka",
-    "omowienie_url": null,
-    "rating": 3400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/gIvRmapl7sX6di87092Rmjdw/site/",
-    "year": 19
-  },
-  {
-    "code": "pom",
-    "name": "Pomniejszenie",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_1_pom/",
-    "rating": 3300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/K7FKfwLplcsjx-o-BYnJq3b1/site/",
-    "year": 27
-  },
-  {
-    "code": "zaw",
-    "name": "Zadanie Zawody",
-    "omowienie_url": null,
-    "rating": 3300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/UiDG8sd_wsS2RfUPL3zQQ1XW/site/",
-    "year": 11
-  },
-  {
-    "code": "zds",
-    "name": "Zdać semestr",
-    "omowienie_url": null,
-    "rating": 3300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/blU9BvjSk9lEJu3StZ_gcxxF/site/",
-    "year": 34
-  },
-  {
-    "code": "osi",
-    "name": "Zadanie Osie symetrii",
-    "omowienie_url": null,
-    "rating": 3200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ERkPm5ZV8stQhX8u7-1D5_ES/site/",
-    "year": 14
-  },
-  {
-    "code": "cza",
-    "name": "CzatBBB",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_1_cza/",
-    "rating": 3200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/R-s87nyFFh8WR12UGiJz_5Ii/site/",
-    "year": 31
-  },
-  {
-    "code": "prz",
-    "name": "Przeglądarka internetowa",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_prz/",
-    "rating": 3200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/85EZxXkAIIDTTesxBDBh-g9l/site/",
-    "year": 33
-  },
-  {
-    "code": "klo",
-    "name": "Klocki",
-    "omowienie_url": null,
-    "rating": 3100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/MLVFQImTjM2RXOsqtEq2gw_y/site/",
-    "year": 15
-  },
-  {
-    "code": "clo",
-    "name": "Zadanie Cło",
-    "omowienie_url": null,
-    "rating": 3100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ptF7RsWMiiMdzzZWt5BKFAnT/site/",
-    "year": 15
-  },
-  {
-    "code": "spr",
-    "name": "Sprawiedliwy podział",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_spr/",
-    "rating": 3100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/aKBekEIo5lK0oSLz2UF4F_d9/site/",
-    "year": 32
-  },
-  {
-    "code": "rob",
-    "name": "Robocik",
-    "omowienie_url": null,
-    "rating": 3100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/p4hlBS7BwoH_rymSj2wtb5_J/site/",
-    "year": 26
-  },
-  {
-    "code": "gra",
-    "name": "Gra platformowa",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_1_gra/",
-    "rating": 3000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/UglLG7z6s5FUkEY21SCW3swi/site/",
-    "year": 28
-  },
-  {
-    "code": "sko",
-    "name": "Zadanie Skoczki",
-    "omowienie_url": null,
-    "rating": 3000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/3BGAy8SxgAh6ZUiC_GwpDKxh/site/",
-    "year": 12
-  },
-  {
-    "code": "las",
-    "name": "Zadanie Łasuchy",
-    "omowienie_url": null,
-    "rating": 3000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Hj7Ko64-xPs_FrzJ4WucMde9/site/",
-    "year": 22
-  },
-  {
-    "code": "ukl",
-    "name": "Układ scalony",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_1_ukl/",
-    "rating": 3000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Pc6EAN80QSM9M34nmz_RtjtI/site/",
-    "year": 27
-  },
-  {
-    "code": "nww",
-    "name": "Najmniejsza wspólna wielokrotność",
-    "omowienie_url": "https://oi.edu.pl/l/oi27_1_nww/",
-    "rating": 2900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/nYCgpBEkq_hw9S-QaoEOOKCI/site/",
-    "year": 27
-  },
-  {
-    "code": "pio",
-    "name": "Pionek",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pio/",
-    "rating": 2900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/NZSCUwz2ACePsBKuVCIVzrRt/site/",
-    "year": 25
-  },
-  {
-    "code": "par",
-    "name": "Para naszyjników",
-    "omowienie_url": null,
-    "rating": 2900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/OtqvpeGnW8TDwTXsatPekUcF/site/",
-    "year": 26
-  },
-  {
-    "code": "pow",
-    "name": "Powódź",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pow/",
-    "rating": 2800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/xCiDtZ0ZX70fyac1Sav8d37J/site/",
-    "year": 25
-  },
-  {
-    "code": "liz",
-    "name": "Zadanie Lizak",
-    "omowienie_url": null,
-    "rating": 2800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/AWhdD7i4V7mupdKWVtpgfGSM/site/",
-    "year": 18
-  },
-  {
-    "code": "mon",
-    "name": "Montażysta",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_1_mon/",
-    "rating": 2800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/oyn0rTJ97w-M1zXYEWD-ScnN/site/",
-    "year": 29
-  },
-  {
-    "code": "usu",
-    "name": "Zadanie Usuwanka",
-    "omowienie_url": null,
-    "rating": 2800,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/WXorPFSPZwmWfJWy1GSuJ9QD/site/",
-    "year": 20
-  },
-  {
-    "code": "kam",
-    "name": "Zadanie Kamyki",
-    "omowienie_url": null,
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Ih7AP4H11ARFeeV2nDSeZlQG/site/",
-    "year": 16
-  },
-  {
-    "code": "laz",
-    "name": "Łazik kosmiczny",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_laz/",
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/0zPKHCR0LnWRqx-IQl07R3HC/site/",
-    "year": 33
-  },
-  {
-    "code": "hot",
-    "name": "Zadanie Hotele",
-    "omowienie_url": null,
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/3_L6ZY7G-HX2CT7tYvkio8wH/site/",
-    "year": 21
-  },
-  {
-    "code": "klo",
-    "name": "Zadanie Klocki",
-    "omowienie_url": null,
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/0Zmxq4x0eoOFjuX1-BEK9-qA/site/",
-    "year": 21
-  },
-  {
-    "code": "par",
-    "name": "Park wodny",
-    "omowienie_url": null,
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/70I-ks8dXjgq3xwzRzLV1w4p/site/",
-    "year": 23
-  },
-  {
-    "code": "lic",
-    "name": "Licznik długu",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_1_lic/",
-    "rating": 2700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/w3anjkOGa2eMEBt_-GYEosat/site/",
-    "year": 28
-  },
-  {
-    "code": "ban",
-    "name": "Bankomat",
-    "omowienie_url": null,
-    "rating": 2600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/hsjAImVbRitFug_CJiZ4Kzdn/site/",
-    "year": 12
-  },
-  {
-    "code": "dos",
-    "name": "Dostawy",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_dos/",
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/xK8Nwxsp_J6k2H63B_YJRWtH/site/",
-    "year": 33
-  },
-  {
-    "code": "bar",
-    "name": "Zadanie Bar sałatkowy",
-    "omowienie_url": null,
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/7xybSzndMlQ8nWLZZsMTcM9C/site/",
-    "year": 21
-  },
-  {
-    "code": "okr",
-    "name": "Zadanie Okresy słów",
-    "omowienie_url": null,
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/d5ZNN_brr5VUd_EG9OuvsTan/site/",
-    "year": 13
-  },
-  {
-    "code": "zap",
-    "name": "Zapobiegliwy student",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_1_zap/",
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/CNaWaG3_YWfd96Qi6T36RnO0/site/",
-    "year": 31
+    "code": "uci",
+    "stage": 2,
+    "year": 15,
+    "rating": 7100,
+    "name": "Zadanie Ucieczka",
+    "url": "https://szkopul.edu.pl/problemset/problem/l3nnsGcqPF6oba0wEKb07Ca0/site/",
+    "omowienie_url": null
   },
   {
     "code": "imp",
-    "name": "Impreza krasnali",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_1_imp/",
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/U9UaVfIMEFZCU5M6RpvcylQT/site/",
-    "year": 29
+    "stage": 3,
+    "year": 32,
+    "rating": 7000,
+    "name": "Impreza",
+    "url": "https://szkopul.edu.pl/problemset/problem/e4VK0jOigVlfMWCyC6VMvNjG/site/",
+    "omowienie_url": null
   },
   {
-    "code": "szp",
-    "name": "Zadanie Szpiedzy",
-    "omowienie_url": null,
-    "rating": 2500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/RiTxbbjmgXZ84FuD9qo15Aq8/site/",
-    "year": 11
+    "code": "buk",
+    "stage": 3,
+    "year": 31,
+    "rating": 7000,
+    "name": "Bukmacher",
+    "url": "https://szkopul.edu.pl/problemset/problem/4fSL9gNn5xhmKxy8YtF8pA9i/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_buk/"
   },
   {
-    "code": "pla",
-    "name": "Plan metra",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pla/",
-    "rating": 2400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/vvd6w7n7EXFVEg3nkqGxEirV/site/",
-    "year": 25
-  },
-  {
-    "code": "tak",
-    "name": "Zadanie Taksówki",
-    "omowienie_url": null,
-    "rating": 2400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Sa5HmhgGMPHhB6qXqPv1asrE/site/",
-    "year": 20
-  },
-  {
-    "code": "sam",
-    "name": "Zadanie Samochodziki",
-    "omowienie_url": null,
-    "rating": 2400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/DNXEM9WX4TRCI0fFbWedf1qq/site/",
-    "year": 12
-  },
-  {
-    "code": "tab",
-    "name": "Tablica binarna",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_1_tab/",
-    "rating": 2400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/3sQlWSD2omwi4M_wdqCbycIW/site/",
-    "year": 28
-  },
-  {
-    "code": "rep",
-    "name": "Reprezentacje różnicowe",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_1_rep/",
-    "rating": 2300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/WLKPphrG7df9acKBOlEMEKY3/site/",
-    "year": 24
-  },
-  {
-    "code": "cuk",
-    "name": "Cukiernia",
-    "omowienie_url": "https://oi.edu.pl/l/oi28_1_cuk/",
-    "rating": 2300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/rr3lU0T8pNn2mAbL07wBTZT3/site/",
-    "year": 28
-  },
-  {
-    "code": "han",
-    "name": "Hanoj",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_han/",
-    "rating": 2200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ZaEHdvJb9rH4mtVMHpBTxGWY/site/",
-    "year": 33
-  },
-  {
-    "code": "klu",
-    "name": "Klubowicze 2",
-    "omowienie_url": null,
-    "rating": 2200,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/iNO3dMisUj2wQ_ywbKfWLlpi/site/",
-    "year": 26
-  },
-  {
-    "code": "pie",
-    "name": "Zadanie Pieczęć",
-    "omowienie_url": null,
-    "rating": 2100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/VbW8KlWy9WK3aYvK55X96X7P/site/",
-    "year": 22
-  },
-  {
-    "code": "tes",
-    "name": "Test na inteligencję",
-    "omowienie_url": null,
-    "rating": 2100,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Ak4wWPkNtHpF-OiulN1gixfW/site/",
-    "year": 17
-  },
-  {
-    "code": "pra",
-    "name": "Prawnicy",
-    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pra/",
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/KkN5UonnNGIG3AuMqoI6xr62/site/",
-    "year": 25
-  },
-  {
-    "code": "lit",
-    "name": "Zadanie Litery",
-    "omowienie_url": null,
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/V1PYHlhJQGTY6KR5ODoTTYU4/site/",
-    "year": 19
-  },
-  {
-    "code": "wyr",
-    "name": "Wyrażenie arytmetyczne",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_wyr/",
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/4ZyJsnINeZGNy0dfeSorm-8V/site/",
-    "year": 33
-  },
-  {
-    "code": "slo",
-    "name": "Zadanie Słonie",
-    "omowienie_url": null,
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/hVt8GQhxDxdYzrhLngOSJuzS/site/",
-    "year": 16
-  },
-  {
-    "code": "pin",
-    "name": "PIN-kod",
-    "omowienie_url": null,
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/g75YwH_dmmU-iDNvnI3Ym0Wf/site/",
-    "year": 11
-  },
-  {
-    "code": "hak",
-    "name": "Hanoj kontratakuje",
-    "omowienie_url": null,
-    "rating": 1900,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Vg3IYa-S857LFPJM1oeX05WH/site/",
-    "year": 34
-  },
-  {
-    "code": "poc",
-    "name": "Pociąg towarowy",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_1_poc/",
-    "rating": 1700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/U5dJG9pa-TT5cl-5Fkf8SrwB/site/",
-    "year": 30
-  },
-  {
-    "code": "pla",
-    "name": "Plakatowanie",
-    "omowienie_url": null,
-    "rating": 1700,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/au-E9FH96-3U9rCKhcNsD5n9/site/",
-    "year": 15
-  },
-  {
-    "code": "sab",
-    "name": "Sabotaż",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_1_sab/",
-    "rating": 1600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/CUjJDGGSEZmO7HvdZU4FKrL6/site/",
-    "year": 24
-  },
-  {
-    "code": "kra",
-    "name": "Zadanie Krążki",
-    "omowienie_url": null,
-    "rating": 1600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/fYXVXOreVxlXTRoHZJXyXF2l/site/",
-    "year": 13
-  },
-  {
-    "code": "dom",
-    "name": "Domino",
-    "omowienie_url": "https://oi.edu.pl/l/oi29_1_dom/",
-    "rating": 1600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/_4AAMIim7XilS6G_v6zD-Vsh/site/",
-    "year": 29
-  },
-  {
-    "code": "bud",
-    "name": "Budowa lotniska",
-    "omowienie_url": "https://oi.edu.pl/l/oi31_1_bud/",
-    "rating": 1600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/E0WdV0P4l3hYG2WAuFWyQ-TV/site/",
-    "year": 31
-  },
-  {
-    "code": "gil",
-    "name": "Gildie",
-    "omowienie_url": null,
-    "rating": 1600,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Oys6jiVOIap59lYCHRwDMbNT/site/",
-    "year": 17
-  },
-  {
-    "code": "fla",
-    "name": "Flappy Bird",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_1_fla/",
-    "rating": 1500,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/eLy9p2a1VStZ4y9y-LdeB-8f/site/",
-    "year": 24
-  },
-  {
-    "code": "szt",
-    "name": "Sztuczka magiczna",
-    "omowienie_url": null,
-    "rating": 1400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/ll7GUlpkvRXwZdYCg-PXscc7/site/",
-    "year": 34
-  },
-  {
-    "code": "kol",
-    "name": "Kolorowy ogród",
-    "omowienie_url": null,
-    "rating": 1400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/Zz0tdm884c_d5MCR408ZPzIG/site/",
-    "year": 34
-  },
-  {
-    "code": "ska",
-    "name": "Zadanie Skarbonki",
-    "omowienie_url": null,
-    "rating": 1400,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/lm7lS3cC3aTRwlRaCztGRkov/site/",
-    "year": 12
-  },
-  {
-    "code": "pod",
-    "name": "Podzielność",
-    "omowienie_url": "https://oi.edu.pl/l/oi24_1_pod/",
-    "rating": 1300,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/cSnlafnvkbirhnQrS9CQ9MEw/site/",
-    "year": 24
-  },
-  {
-    "code": "zam",
-    "name": "Zamek cykliczny",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_zam/",
-    "rating": 1000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/mLyF3KRZMSxwdnrKhXMOjUFJ/site/",
-    "year": 32
-  },
-  {
-    "code": "ply",
-    "name": "Płytkie nawiasowania",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_1_ply/",
-    "rating": 1000,
-    "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/KlznBqTfieN-sWvUfTD0BJdT/site/",
-    "year": 30
+    "code": "lam",
+    "stage": 3,
+    "year": 21,
+    "rating": 7000,
+    "name": "Zadanie Lampy s\u0142oneczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/GBNhbXwWhoCD5GHjNFAm_pOJ/site/",
+    "omowienie_url": null
   },
   {
     "code": "pre",
-    "name": "Prezenty",
-    "omowienie_url": null,
-    "rating": 800,
+    "stage": 3,
+    "year": 19,
+    "rating": 7000,
+    "name": "Zadanie Prefiksufiks",
+    "url": "https://szkopul.edu.pl/problemset/problem/oFbHZH1QYy8yYlyN9AezBIZb/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ska",
+    "stage": 2,
+    "year": 14,
+    "rating": 7000,
+    "name": "Zadanie Skalniak",
+    "url": "https://szkopul.edu.pl/problemset/problem/s5ECsFKlMHti0g29uVkdKlQw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "squ*",
+    "stage": 3,
+    "year": 19,
+    "rating": 7000,
+    "name": "Zadanie Squarki",
+    "url": "https://szkopul.edu.pl/problemset/problem/SuCISzzpTLd_Zi8dH9fwZRVD/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sta*",
+    "stage": 3,
+    "year": 31,
+    "rating": 7000,
+    "name": "Stacje benzynowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/w81PZBQWXQLxw58J7yQ2qGfw/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_sta/"
+  },
+  {
+    "code": "tro",
+    "stage": 3,
+    "year": 15,
+    "rating": 7000,
+    "name": "Zadanie Tr\u00f3jk\u0105ty",
+    "url": "https://szkopul.edu.pl/problemset/problem/oFbVh8iOGlqNYUUueTt5V9N4/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "met",
+    "stage": 3,
+    "year": 18,
+    "rating": 7000,
+    "name": "Zadanie Meteory",
+    "url": "https://szkopul.edu.pl/problemset/problem/czzVm7v3I58TnPHzBgWiyELT/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tur",
+    "stage": 3,
+    "year": 25,
+    "rating": 7000,
+    "name": "Turniej tr\u00f3jinformatyczny",
+    "url": "https://szkopul.edu.pl/problemset/problem/URPMk7vthz60i1J3MT3XbIIO/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_tur/"
+  },
+  {
+    "code": "dzi*",
+    "stage": 3,
+    "year": 12,
+    "rating": 6900,
+    "name": "Zadanie Dziuple",
+    "url": "https://szkopul.edu.pl/problemset/problem/atihJqrcNoLaL1fJoBZF1UA9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wag",
+    "stage": 3,
+    "year": 14,
+    "rating": 6900,
+    "name": "Zadanie Waga czw\u00f3rkowa",
+    "url": "https://szkopul.edu.pl/problemset/problem/yAp_TKw6g0VUWE2TJfzia9y0/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tab",
+    "stage": 3,
+    "year": 22,
+    "rating": 6900,
+    "name": "Zadanie Tablice kierunkowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/4roJ2TqCXhLN6ftK2jiWKlO9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kry",
+    "stage": 3,
+    "year": 13,
+    "rating": 6900,
+    "name": "Zadanie Kryszta\u0142y",
+    "url": "https://szkopul.edu.pl/problemset/problem/yR-PeT6cqju4_0heF5rfDbdJ/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "met",
+    "stage": 3,
+    "year": 29,
+    "rating": 6900,
+    "name": "Meteory",
+    "url": "https://szkopul.edu.pl/problemset/problem/k6tz-HdwVKUeP7p9RMpRE6RO/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_met/"
+  },
+  {
+    "code": "klo",
+    "stage": 3,
+    "year": 14,
+    "rating": 6900,
+    "name": "Klocki",
+    "url": "https://szkopul.edu.pl/problemset/problem/dzRn8XS_ypGMFV-bqZLgBBB5/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "piz*",
+    "stage": 3,
+    "year": 24,
+    "rating": 6900,
+    "name": "Dostawca pizzy",
+    "url": "https://szkopul.edu.pl/problemset/problem/q_HBwDECevrQ2iQh1wT6ssx2/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_piz/"
+  },
+  {
+    "code": "fes",
     "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/TSAYIEWldfgSCwwdtbYrU0fr/site/",
-    "year": 34
+    "year": 19,
+    "rating": 6900,
+    "name": "Zadanie Festyn",
+    "url": "https://szkopul.edu.pl/problemset/problem/Uj68uHfSzX4ZTxnFUWq7zN5E/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mis",
+    "stage": 3,
+    "year": 11,
+    "rating": 6900,
+    "name": "Misie-Patysie",
+    "url": "https://szkopul.edu.pl/problemset/problem/8oUmi6G8bsCV8a3A6vhlV11O/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lok",
+    "stage": 3,
+    "year": 32,
+    "rating": 6900,
+    "name": "Lokacja miasta",
+    "url": "https://szkopul.edu.pl/problemset/problem/kmlK5IbCdIU-irH7fH0sNurg/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "oce",
+    "stage": 3,
+    "year": 24,
+    "rating": 6900,
+    "name": "Oceny",
+    "url": "https://szkopul.edu.pl/problemset/problem/0KG8REkSLNnY5sVkm7Aei_R7/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_oce/"
+  },
+  {
+    "code": "kol*",
+    "stage": 3,
+    "year": 14,
+    "rating": 6900,
+    "name": "Zadanie Koleje",
+    "url": "https://szkopul.edu.pl/problemset/problem/tNexGGGfl9rXi0IJkMjeA-SM/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wys",
+    "stage": 3,
+    "year": 11,
+    "rating": 6900,
+    "name": "Zadanie Wyspy",
+    "url": "https://szkopul.edu.pl/problemset/problem/wPNHEHvCW-eLTl0dHA35gXfH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "imp",
+    "stage": 3,
+    "year": 18,
+    "rating": 6900,
+    "name": "Zadanie Impreza",
+    "url": "https://szkopul.edu.pl/problemset/problem/PCtteC6gKwc2ZikW8nUZzfyh/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sch",
+    "stage": 2,
+    "year": 32,
+    "rating": 6900,
+    "name": "Schody",
+    "url": "https://szkopul.edu.pl/problemset/problem/ZssB17GDoiGqYttYNAaEIoOh/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_2_sch/"
+  },
+  {
+    "code": "par",
+    "stage": 3,
+    "year": 30,
+    "rating": 6900,
+    "name": "Park linowy",
+    "url": "https://szkopul.edu.pl/problemset/problem/cjFRBobRWAkz8vO_c9ocKF3c/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_par/"
+  },
+  {
+    "code": "kom",
+    "stage": 3,
+    "year": 28,
+    "rating": 6800,
+    "name": "Komunikacja mi\u0119dzyplanetarna",
+    "url": "https://szkopul.edu.pl/problemset/problem/43LcdhShos7i99wnVNtQYUUK/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_kom/"
+  },
+  {
+    "code": "tou",
+    "stage": 2,
+    "year": 19,
+    "rating": 6800,
+    "name": "Zadanie Tour de Bajtocja",
+    "url": "https://szkopul.edu.pl/problemset/problem/RAWtcawtbUaBmPDAW0que_s9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wys",
+    "stage": 3,
+    "year": 31,
+    "rating": 6800,
+    "name": "Wy\u015bcig kolarski",
+    "url": "https://szkopul.edu.pl/problemset/problem/vi23594m9-57bDiIC-M_ydYe/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_wys/"
+  },
+  {
+    "code": "szu",
+    "stage": 3,
+    "year": 32,
+    "rating": 6800,
+    "name": "Szum",
+    "url": "https://szkopul.edu.pl/problemset/problem/d59fuJ6NUoX5JP0yKtgT8hlI/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ogr*",
+    "stage": 3,
+    "year": 32,
+    "rating": 6800,
+    "name": "Ogrodzenie",
+    "url": "https://szkopul.edu.pl/problemset/problem/V4Dd0K6T4K8AB9Nq7tQQEYTm/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ukr*",
+    "stage": 3,
+    "year": 33,
+    "rating": 6800,
+    "name": "Ukryte drzewo",
+    "url": "https://szkopul.edu.pl/problemset/problem/_RHi9wOdNMRwWpB0piclsoL0/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_ukr/"
+  },
+  {
+    "code": "pod",
+    "stage": 3,
+    "year": 15,
+    "rating": 6800,
+    "name": "Zadanie Podzia\u0142 kr\u00f3lestwa",
+    "url": "https://szkopul.edu.pl/problemset/problem/a-E26wgLFqHZJv98qc9jQe2E/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "per",
+    "stage": 3,
+    "year": 31,
+    "rating": 6800,
+    "name": "Permutacje",
+    "url": "https://szkopul.edu.pl/problemset/problem/wMZ62WnmaHQL6UekhsCgrJWs/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_per/"
+  },
+  {
+    "code": "ska",
+    "stage": 3,
+    "year": 31,
+    "rating": 6700,
+    "name": "Skarb",
+    "url": "https://szkopul.edu.pl/problemset/problem/m4pT3jPq5bbo8jKks590ur2l/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_ska/"
+  },
+  {
+    "code": "zos",
+    "stage": 3,
+    "year": 13,
+    "rating": 6700,
+    "name": "Zadanie Zosia",
+    "url": "https://szkopul.edu.pl/problemset/problem/Igfr_XfXWhPW-td_1TuZvWm1/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wys*",
+    "stage": 2,
+    "year": 16,
+    "rating": 6700,
+    "name": "Wyspy na tr\u00f3jk\u0105tnej sieci",
+    "url": "https://szkopul.edu.pl/problemset/problem/KrDYc6Wu8OK_pwfh9EKVkrr7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ork",
+    "stage": 2,
+    "year": 13,
+    "rating": 6700,
+    "name": "Zadanie Orka",
+    "url": "https://szkopul.edu.pl/problemset/problem/KLuOAAmU_h7SoX2qtgmAwXV2/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wie",
+    "stage": 3,
+    "year": 25,
+    "rating": 6700,
+    "name": "Wielomian",
+    "url": "https://szkopul.edu.pl/problemset/problem/9JvSAnyf5d1FlPAEXEdUAtCz/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_wie/"
+  },
+  {
+    "code": "prz",
+    "stage": 2,
+    "year": 16,
+    "rating": 6700,
+    "name": "Przechadzka Bajtusia",
+    "url": "https://szkopul.edu.pl/problemset/problem/IYh7QVxUYwFMci3pSbYuCgA7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "las",
+    "stage": 3,
+    "year": 20,
+    "rating": 6700,
+    "name": "Laser",
+    "url": "https://szkopul.edu.pl/problemset/problem/50NNSYZSygWhYhYv77iwZYP7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ryc",
+    "stage": 2,
+    "year": 31,
+    "rating": 6700,
+    "name": "Rycerz",
+    "url": "https://szkopul.edu.pl/problemset/problem/8ysq4JJXJ8Ol08M8cn36UmkM/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_2_ryc/"
+  },
+  {
+    "code": "nie",
+    "stage": 3,
+    "year": 23,
+    "rating": 6700,
+    "name": "Niebanalne podr\u00f3\u017ce",
+    "url": "https://szkopul.edu.pl/problemset/problem/YY6-3ua-C1rt7q-97laWc0UP/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wyk",
+    "stage": 1,
+    "year": 18,
+    "rating": 6600,
+    "name": "Zadanie Wykres",
+    "url": "https://szkopul.edu.pl/problemset/problem/B_vttDAkEdLGRjWYO2JvR0Sr/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lyz",
+    "stage": 2,
+    "year": 16,
+    "rating": 6600,
+    "name": "Zadanie \u0141y\u017cwy",
+    "url": "https://szkopul.edu.pl/problemset/problem/kadKFW3YScAMW8o20u0BctQh/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pan",
+    "stage": 3,
+    "year": 21,
+    "rating": 6600,
+    "name": "Zadanie Panele s\u0142oneczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/hzKdkq0maus68ExIKeHyERTJ/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "szp",
+    "stage": 3,
+    "year": 32,
+    "rating": 6600,
+    "name": "Szpiedzy",
+    "url": "https://szkopul.edu.pl/problemset/problem/4Gg0Z5las1xGQuKdkm77Kzvh/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wyc",
+    "stage": 3,
+    "year": 22,
+    "rating": 6600,
+    "name": "Zadanie Wycieczki",
+    "url": "https://szkopul.edu.pl/problemset/problem/zKf5Ua8okcS0jngsrTgKVM9L/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zal",
+    "stage": 3,
+    "year": 21,
+    "rating": 6600,
+    "name": "Zadanie Za\u0142adunek",
+    "url": "https://szkopul.edu.pl/problemset/problem/tbAODT0mS1ZwmNfteVw6W8JZ/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "rem",
+    "stage": 3,
+    "year": 26,
+    "rating": 6600,
+    "name": "Remont",
+    "url": "https://szkopul.edu.pl/problemset/problem/xNjwUvwdHQoQTFBrmyG8vD1O/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_rem/"
+  },
+  {
+    "code": "hur",
+    "stage": 3,
+    "year": 19,
+    "rating": 6600,
+    "name": "Zadanie Hurtownia",
+    "url": "https://szkopul.edu.pl/problemset/problem/hbT9J8hl2Xw1zWGJBsXN9aic/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dyn*",
+    "stage": 3,
+    "year": 18,
+    "rating": 6600,
+    "name": "Zadanie Dynamit",
+    "url": "https://szkopul.edu.pl/problemset/problem/JaAJ5t9WezcTv8GcwGAqAW_6/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ddl",
+    "stage": 3,
+    "year": 25,
+    "rating": 6600,
+    "name": "Dwa d\u0142ugie lizaki",
+    "url": "https://szkopul.edu.pl/problemset/problem/Kmofhbw9cTx06gSZg-C5MiBU/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_ddl/"
+  },
+  {
+    "code": "kos",
+    "stage": 2,
+    "year": 12,
+    "rating": 6500,
+    "name": "Zadanie Ko\u015bci",
+    "url": "https://szkopul.edu.pl/problemset/problem/8OrJo8TOlY9pynt7Tr9jMzzW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tom",
+    "stage": 2,
+    "year": 25,
+    "rating": 6500,
+    "name": "Tomik poezji",
+    "url": "https://szkopul.edu.pl/problemset/problem/Hhip15j-8Ro2dOb_4oB98C-G/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_2_tom/"
+  },
+  {
+    "code": "ins",
+    "stage": 3,
+    "year": 18,
+    "rating": 6500,
+    "name": "Zadanie Inspekcja",
+    "url": "https://szkopul.edu.pl/problemset/problem/bLHHUzy1-byoiJSbilgpI6Dc/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "klu",
+    "stage": 3,
+    "year": 23,
+    "rating": 6500,
+    "name": "Klubowicze",
+    "url": "https://szkopul.edu.pl/problemset/problem/3Kqkgeapr-W-MBprNjUDGICL/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dwu",
+    "stage": 3,
+    "year": 12,
+    "rating": 6500,
+    "name": "Zadanie Dwuszereg",
+    "url": "https://szkopul.edu.pl/problemset/problem/TcT3eHfPGmUV2NmvzqyvVn9e/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tak",
+    "stage": 3,
+    "year": 25,
+    "rating": 6500,
+    "name": "Taks\u00f3wki",
+    "url": "https://szkopul.edu.pl/problemset/problem/pxbqUTPy3IuPDul9FdT2_Sth/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_tak/"
+  },
+  {
+    "code": "gaz",
+    "stage": 3,
+    "year": 14,
+    "rating": 6500,
+    "name": "Zadanie Gazoci\u0105gi",
+    "url": "https://szkopul.edu.pl/problemset/problem/dPgIN7IwQ8JfKdyk3zTpUMiu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lis",
+    "stage": 2,
+    "year": 13,
+    "rating": 6500,
+    "name": "Zadanie Listonosz",
+    "url": "https://szkopul.edu.pl/problemset/problem/nsSLrY6UH0E6VMOb3k5kOAtO/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "drw",
+    "stage": 2,
+    "year": 30,
+    "rating": 6500,
+    "name": "Drwale",
+    "url": "https://szkopul.edu.pl/problemset/problem/fh8k3DcWsZB3OwD8rSLJw7SQ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_2_drw/"
+  },
+  {
+    "code": "est",
+    "stage": 3,
+    "year": 13,
+    "rating": 6500,
+    "name": "Zadanie Estetyczny tekst",
+    "url": "https://szkopul.edu.pl/problemset/problem/WPdj4dv7QzWPuqWA9FJi55k5/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "owc",
+    "stage": 2,
+    "year": 17,
+    "rating": 6500,
+    "name": "Zadanie Owce",
+    "url": "https://szkopul.edu.pl/problemset/problem/ZJVIyol5_xl_W3I8dFikC_5F/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mod",
+    "stage": 3,
+    "year": 22,
+    "rating": 6500,
+    "name": "Zadanie Modernizacja autostrady",
+    "url": "https://szkopul.edu.pl/problemset/problem/z0rincXf7fi157ycO_Sl0bCb/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "doo",
+    "stage": 3,
+    "year": 21,
+    "rating": 6500,
+    "name": "Zadanie Dooko\u0142a \u015bwiata",
+    "url": "https://szkopul.edu.pl/problemset/problem/hogW-qBD1uDPGDS4jTohYMwc/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mon*",
+    "stage": 3,
+    "year": 17,
+    "rating": 6400,
+    "name": "Zadanie Monotoniczno\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/VKZkUdyICxgRgJFZ7qxob8JX/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "orn",
+    "stage": 3,
+    "year": 26,
+    "rating": 6400,
+    "name": "Ornitolog",
+    "url": "https://szkopul.edu.pl/problemset/problem/3QSA66sDeX0fi-Ry_gX1WXhy/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_orn/"
+  },
+  {
+    "code": "naw",
+    "stage": 3,
+    "year": 28,
+    "rating": 6400,
+    "name": "Nawiasowania",
+    "url": "https://szkopul.edu.pl/problemset/problem/YmEnXY44jxuLdZPFrhWOfOQi/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_naw/"
+  },
+  {
+    "code": "poc",
+    "stage": 2,
+    "year": 15,
+    "rating": 6400,
+    "name": "Zadanie Poci\u0105gi",
+    "url": "https://szkopul.edu.pl/problemset/problem/_aNlLfqZBTY6FRf2_IGScTLn/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sum",
+    "stage": 2,
+    "year": 24,
+    "rating": 6400,
+    "name": "Suma cyfr",
+    "url": "https://szkopul.edu.pl/problemset/problem/Ng815bt4Fko9lj2-l7eVl3Aw/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_2_sum/"
+  },
+  {
+    "code": "rzb",
+    "stage": 3,
+    "year": 33,
+    "rating": 6400,
+    "name": "Rozbudowa",
+    "url": "https://szkopul.edu.pl/problemset/problem/nNRmLjU-KBuT9rVjbu8Hl8js/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_rzb/"
+  },
+  {
+    "code": "mis",
+    "stage": 3,
+    "year": 13,
+    "rating": 6400,
+    "name": "Zadanie Misie",
+    "url": "https://szkopul.edu.pl/problemset/problem/rjT2toimgFwJAHEb_-Lm75qm/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gdz",
+    "stage": 3,
+    "year": 20,
+    "rating": 6400,
+    "name": "Gdzie jest jedynka?",
+    "url": "https://szkopul.edu.pl/problemset/problem/2TMZ0x-MC86QBBwLrqDfUVVd/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sza",
+    "stage": 3,
+    "year": 29,
+    "rating": 6400,
+    "name": "Szablon 2",
+    "url": "https://szkopul.edu.pl/problemset/problem/4GJfmOVwv_koH74nf7IV3lr9/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_sza/"
+  },
+  {
+    "code": "spo",
+    "stage": 2,
+    "year": 33,
+    "rating": 6400,
+    "name": "Spotkanie na Bajhattanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/Nj5KslMblkAfffMZtJPVBjxl/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_2_spo/"
+  },
+  {
+    "code": "lic",
+    "stage": 3,
+    "year": 19,
+    "rating": 6400,
+    "name": "Licytacja",
+    "url": "https://szkopul.edu.pl/problemset/problem/deIZtcberd8cAXH64zlIq0wC/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wie*",
+    "stage": 3,
+    "year": 16,
+    "rating": 6400,
+    "name": "Zadanie Wied\u017amak",
+    "url": "https://szkopul.edu.pl/problemset/problem/LpgPj1kMBd1aIsADYqkUQf2U/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sko",
+    "stage": 3,
+    "year": 30,
+    "rating": 6300,
+    "name": "Skoczek",
+    "url": "https://szkopul.edu.pl/problemset/problem/-QD3vIxFVPowQFPWpfD8AWS7/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_3_sko/"
+  },
+  {
+    "code": "odw",
+    "stage": 3,
+    "year": 14,
+    "rating": 6300,
+    "name": "Zadanie Odwa\u017cniki",
+    "url": "https://szkopul.edu.pl/problemset/problem/h_QPStxSmfEHuL2h_I5Qpa29/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "imp*",
+    "stage": 3,
+    "year": 29,
+    "rating": 6300,
+    "name": "Impreza krasnali 2",
+    "url": "https://szkopul.edu.pl/problemset/problem/2ZKQK-DbGaGSH4NAOY36o93L/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "blo*",
+    "stage": 2,
+    "year": 15,
+    "rating": 6300,
+    "name": "Zadanie Blokada",
+    "url": "https://szkopul.edu.pl/problemset/problem/JkT6CwdepjCQnJ9c6CwxHolZ/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wie",
+    "stage": 2,
+    "year": 27,
+    "rating": 6300,
+    "name": "Wielki Upadek",
+    "url": "https://szkopul.edu.pl/problemset/problem/1asri4nHTSmINAOKJ-iUZf6f/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_2_wie/"
+  },
+  {
+    "code": "aut",
+    "stage": 3,
+    "year": 12,
+    "rating": 6300,
+    "name": "Zadanie Autobus",
+    "url": "https://szkopul.edu.pl/problemset/problem/YBrY12KT6hTbgYrqwXhH3soW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pat",
+    "stage": 3,
+    "year": 18,
+    "rating": 6300,
+    "name": "Zadanie Patyczki",
+    "url": "https://szkopul.edu.pl/problemset/problem/iqmKYlJL1Oz_sPCgi1BLqKRx/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sta",
+    "stage": 3,
+    "year": 15,
+    "rating": 6300,
+    "name": "Zadanie Stacja",
+    "url": "https://szkopul.edu.pl/problemset/problem/7Pd1uIyue3oHambW1v-ADJDN/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pus",
+    "stage": 2,
+    "year": 22,
+    "rating": 6300,
+    "name": "Zadanie Pustynia",
+    "url": "https://szkopul.edu.pl/problemset/problem/_PLjXEFyR0XMBQ-kZ1k_GgHE/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dlu",
+    "stage": 3,
+    "year": 26,
+    "rating": 6300,
+    "name": "D\u0142ugie podr\u00f3\u017ce",
+    "url": "https://szkopul.edu.pl/problemset/problem/QHh99tBu4p9FMsFohv4da7S7/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_dlu/"
+  },
+  {
+    "code": "wsp",
+    "stage": 2,
+    "year": 30,
+    "rating": 6300,
+    "name": "Wspinaczka",
+    "url": "https://szkopul.edu.pl/problemset/problem/dqDbPTjXtS9KK9xXHD4qAiie/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wsp/"
+  },
+  {
+    "code": "mos*",
+    "stage": 2,
+    "year": 11,
+    "rating": 6300,
+    "name": "Zadanie Most",
+    "url": "https://szkopul.edu.pl/problemset/problem/QOI_596ZIIk4CbamVRXVvbAI/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zam",
+    "stage": 2,
+    "year": 24,
+    "rating": 6300,
+    "name": "Zamek",
+    "url": "https://szkopul.edu.pl/problemset/problem/7Lmwi_qxvuplTPlhRuci1UBt/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_2_zam/"
+  },
+  {
+    "code": "ark",
+    "stage": 2,
+    "year": 23,
+    "rating": 6300,
+    "name": "Arkanoid",
+    "url": "https://szkopul.edu.pl/problemset/problem/O730xgZEVynTWBmscBinhMbD/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pow",
+    "stage": 2,
+    "year": 14,
+    "rating": 6300,
+    "name": "Zadanie Pow\u00f3d\u017a",
+    "url": "https://szkopul.edu.pl/problemset/problem/YRNDuAjf8bbh4zv40WLnreDO/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sza",
+    "stage": 2,
+    "year": 19,
+    "rating": 6200,
+    "name": "Zadanie Szatnia",
+    "url": "https://szkopul.edu.pl/problemset/problem/E_UP8if3dQ6IUlFNsD1CQOdy/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kon",
+    "stage": 2,
+    "year": 25,
+    "rating": 6200,
+    "name": "Konduktor",
+    "url": "https://szkopul.edu.pl/problemset/problem/lbADmW7d353d0F0iw4kXTjsl/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_2_kon/"
+  },
+  {
+    "code": "okr",
+    "stage": 2,
+    "year": 19,
+    "rating": 6200,
+    "name": "Zadanie Okropny wiersz",
+    "url": "https://szkopul.edu.pl/problemset/problem/h9erYqBkPcC8KtSvLhMzhgjw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "rot",
+    "stage": 2,
+    "year": 18,
+    "rating": 6200,
+    "name": "Rotacje na drzewie",
+    "url": "https://szkopul.edu.pl/problemset/problem/OELzSaMp2K7WAgCzcYYaKI1b/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tab",
+    "stage": 3,
+    "year": 16,
+    "rating": 6200,
+    "name": "Zadanie Tablice",
+    "url": "https://szkopul.edu.pl/problemset/problem/_i0PmDyArk7mCW0eUJJzEVOA/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "trz*",
+    "stage": 3,
+    "year": 25,
+    "rating": 6200,
+    "name": "Trzy wie\u017ce 2",
+    "url": "https://szkopul.edu.pl/problemset/problem/VAWioeFeAgo2s3xeUQAd_amg/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_trz/"
+  },
+  {
+    "code": "age",
+    "stage": 2,
+    "year": 29,
+    "rating": 6200,
+    "name": "Agenci",
+    "url": "https://szkopul.edu.pl/problemset/problem/weKRWGa1NgLNHT1WLDo5ohuH/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_2_age/"
+  },
+  {
+    "code": "piw",
+    "stage": 3,
+    "year": 32,
+    "rating": 6200,
+    "name": "Przyjaciele i wrogowie",
+    "url": "https://szkopul.edu.pl/problemset/problem/SSCZFOeuhe8_DNgsgFo9moDz/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "hyd",
+    "stage": 1,
+    "year": 23,
+    "rating": 6200,
+    "name": "Hydrorozgrywka",
+    "url": "https://szkopul.edu.pl/problemset/problem/y9HM1ctDU8V8xLMRUYACDIRs/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dwa*",
+    "stage": 3,
+    "year": 25,
+    "rating": 6200,
+    "name": "Dwa pionki",
+    "url": "https://szkopul.edu.pl/problemset/problem/vl-wrtcyzmOumStUcnXGiQTm/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_dwa/"
+  },
+  {
+    "code": "sza",
+    "stage": 2,
+    "year": 12,
+    "rating": 6200,
+    "name": "Zadanie Szablon",
+    "url": "https://szkopul.edu.pl/problemset/problem/a3IarwgOdubufXQ89OsQz3v_/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "waz",
+    "stage": 1,
+    "year": 21,
+    "rating": 6200,
+    "name": "Zadanie W\u0105\u017c",
+    "url": "https://szkopul.edu.pl/problemset/problem/QAgI7JLH5V0TTGSBW9hCjGPz/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "bbb",
+    "stage": 2,
+    "year": 15,
+    "rating": 6200,
+    "name": "Zadanie BBB",
+    "url": "https://szkopul.edu.pl/problemset/problem/GaSxd7JWqK-Ukr7EDxAaJLAg/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "drz",
+    "stage": 2,
+    "year": 32,
+    "rating": 6200,
+    "name": "Drzewo genealogiczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/0I18dLrp40xsAiQ-qMLmX-jP/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_2_drz/"
+  },
+  {
+    "code": "kur",
+    "stage": 2,
+    "year": 22,
+    "rating": 6200,
+    "name": "Zadanie Kurs szybkiego czytania",
+    "url": "https://szkopul.edu.pl/problemset/problem/vX48bEW0i5IRszoCOP_f78Dc/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wyb",
+    "stage": 3,
+    "year": 29,
+    "rating": 6200,
+    "name": "Wybredny Bajtazar",
+    "url": "https://szkopul.edu.pl/problemset/problem/n986eRgmdL0DsqT2Hn5aFDRs/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_wyb/"
+  },
+  {
+    "code": "zja",
+    "stage": 3,
+    "year": 26,
+    "rating": 6200,
+    "name": "Zjazd obie\u017cy\u015bwiat\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/bS_effBgQtuS7NXJA_dn7Ogm/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_zja/"
+  },
+  {
+    "code": "kom",
+    "stage": 3,
+    "year": 25,
+    "rating": 6100,
+    "name": "Liczby kompletne",
+    "url": "https://szkopul.edu.pl/problemset/problem/GfNdWdsmfgHxoByl0ETuZW9c/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_3_kom/"
+  },
+  {
+    "code": "gra*",
+    "stage": 3,
+    "year": 20,
+    "rating": 6100,
+    "name": "Zadanie Gra Tower Defense",
+    "url": "https://szkopul.edu.pl/problemset/problem/OuZMUi4nBcPXMIOr10Z-JGsG/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wir*",
+    "stage": 2,
+    "year": 30,
+    "rating": 6100,
+    "name": "Wirus",
+    "url": "https://szkopul.edu.pl/problemset/problem/c9kbLOJVLHiQDcmiNo8Pa4w6/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wir/"
+  },
+  {
+    "code": "cia",
+    "stage": 2,
+    "year": 31,
+    "rating": 6100,
+    "name": "Ci\u0105g binarny",
+    "url": "https://szkopul.edu.pl/problemset/problem/q6f5K7O79TpYR7yuZVrQpy_d/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_2_cia/"
+  },
+  {
+    "code": "des",
+    "stage": 3,
+    "year": 33,
+    "rating": 6100,
+    "name": "Deszcze meteor\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/a0qKqyZmbnu2gCu_P8LSmKtV/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_3_des/"
+  },
+  {
+    "code": "gra",
+    "stage": 3,
+    "year": 26,
+    "rating": 6100,
+    "name": "Gra w dzielniki",
+    "url": "https://szkopul.edu.pl/problemset/problem/k4iPPyQbhkKRE3kLi6zjUbWz/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_gra/"
+  },
+  {
+    "code": "wca",
+    "stage": 2,
+    "year": 23,
+    "rating": 6100,
+    "name": "Wcale nie Nim",
+    "url": "https://szkopul.edu.pl/problemset/problem/M5CruI5eCu8elnNFHuiXBrvV/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wag",
+    "stage": 3,
+    "year": 29,
+    "rating": 6100,
+    "name": "Waga",
+    "url": "https://szkopul.edu.pl/problemset/problem/dd4KmATYng1s8UbSvaXmqlHX/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_wag/"
+  },
+  {
+    "code": "mid",
+    "stage": 3,
+    "year": 24,
+    "rating": 6100,
+    "name": "Midas",
+    "url": "https://szkopul.edu.pl/problemset/problem/wrTmzO9-dzEbLtsRUCdMV2_W/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_3_mid/"
+  },
+  {
+    "code": "pos",
+    "stage": 3,
+    "year": 23,
+    "rating": 6100,
+    "name": "Pos\u0142aniec",
+    "url": "https://szkopul.edu.pl/problemset/problem/Mk-9GNDtSal6h_8T4n9Ezq9M/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tur",
+    "stage": 2,
+    "year": 11,
+    "rating": 6100,
+    "name": "Zadanie Turniej",
+    "url": "https://szkopul.edu.pl/problemset/problem/ri4yM2hhYsgA4mo79cLwyLg9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "odw*",
+    "stage": 3,
+    "year": 22,
+    "rating": 6100,
+    "name": "Zadanie Odwiedziny",
+    "url": "https://szkopul.edu.pl/problemset/problem/Mlar--JvS1gThazr04pNorHN/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lot*",
+    "stage": 2,
+    "year": 12,
+    "rating": 6100,
+    "name": "Zadanie Lot na Marsa",
+    "url": "https://szkopul.edu.pl/problemset/problem/Pkrgm_f8O21tkD-WlEFd1VB5/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "czw",
+    "stage": 2,
+    "year": 27,
+    "rating": 6100,
+    "name": "Drzewo czw\u00f3rkowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/GcP-wwgKv1HiCzuFRKE6n7-U/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_2_czw/"
+  },
+  {
+    "code": "dro",
+    "stage": 3,
+    "year": 28,
+    "rating": 6100,
+    "name": "Droga do domu",
+    "url": "https://szkopul.edu.pl/problemset/problem/ZfS_tobZ_7xdR6D5s6Tegur3/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_dro/"
+  },
+  {
+    "code": "kon",
+    "stage": 2,
+    "year": 29,
+    "rating": 6100,
+    "name": "Konkurs ta\u0144ca towarzyskiego",
+    "url": "https://szkopul.edu.pl/problemset/problem/TEuljz3gsotYQRUKdlEZZr1G/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_2_kon/"
+  },
+  {
+    "code": "prz*",
+    "stage": 2,
+    "year": 25,
+    "rating": 6100,
+    "name": "Przelewy",
+    "url": "https://szkopul.edu.pl/problemset/problem/o4N9I1hFMnpCUm0sjmIEYx_2/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_2_prz/"
+  },
+  {
+    "code": "sza",
+    "stage": 2,
+    "year": 28,
+    "rating": 6000,
+    "name": "Szablon Bajtogrodu",
+    "url": "https://szkopul.edu.pl/problemset/problem/y-mTVYClxMJcgMhUnHaUqPPq/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "les",
+    "stage": 3,
+    "year": 28,
+    "rating": 6000,
+    "name": "Les Biterables",
+    "url": "https://szkopul.edu.pl/problemset/problem/Lpz563_ATiESIrNZxiT5bwIx/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_les/"
+  },
+  {
+    "code": "tru",
+    "stage": 2,
+    "year": 27,
+    "rating": 6000,
+    "name": "Trudny dylemat przedszkolanina",
+    "url": "https://szkopul.edu.pl/problemset/problem/iJJmCcYiYpjxJP682ai0jToE/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_2_tru/"
+  },
+  {
+    "code": "glo",
+    "stage": 3,
+    "year": 29,
+    "rating": 6000,
+    "name": "G\u0142osowanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/BM4yZ7Mo9yZtUdXxVdZAkAjs/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_glo/"
+  },
+  {
+    "code": "tel",
+    "stage": 2,
+    "year": 17,
+    "rating": 6000,
+    "name": "Zadanie Teleporty",
+    "url": "https://szkopul.edu.pl/problemset/problem/unYhfsxoVEsb1O89HLtzjWc5/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tet",
+    "stage": 2,
+    "year": 14,
+    "rating": 6000,
+    "name": "Zadanie Tetris Attack",
+    "url": "https://szkopul.edu.pl/problemset/problem/noPY-IL0vsAi2TiXF-v2f5Br/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "met",
+    "stage": 2,
+    "year": 13,
+    "rating": 6000,
+    "name": "Zadanie Metro",
+    "url": "https://szkopul.edu.pl/problemset/problem/iho4pUEITa4G4NJDKU1-8z8g/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "far*",
+    "stage": 3,
+    "year": 21,
+    "rating": 6000,
+    "name": "Zadanie FarmerCraft",
+    "url": "https://szkopul.edu.pl/problemset/problem/vxIJvdKsTWZup9JYnSgRZPT3/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gra",
+    "stage": 2,
+    "year": 30,
+    "rating": 6000,
+    "name": "Gra w kolorowanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/BefzQSkyOOBhuycp8gvD8XdG/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_2_gra/"
+  },
+  {
+    "code": "sup",
+    "stage": 2,
+    "year": 21,
+    "rating": 6000,
+    "name": "Zadanie Superkomputer",
+    "url": "https://szkopul.edu.pl/problemset/problem/e9vyycMN_DMDnRVsNpTUcH5K/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wyj",
+    "stage": 3,
+    "year": 31,
+    "rating": 6000,
+    "name": "Wyj\u015bcia ewakuacyjne",
+    "url": "https://szkopul.edu.pl/problemset/problem/89019WebQziwBUs7fTVV_lrA/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_3_wyj/"
+  },
+  {
+    "code": "wag",
+    "stage": 2,
+    "year": 30,
+    "rating": 6000,
+    "name": "Wagony",
+    "url": "https://szkopul.edu.pl/problemset/problem/UtJx9fM6UT2oxXFenSPjiz5C/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_2_wag/"
+  },
+  {
+    "code": "raj",
+    "stage": 2,
+    "year": 21,
+    "rating": 5900,
+    "name": "Zadanie Rajd",
+    "url": "https://szkopul.edu.pl/problemset/problem/orur2kPvWQR0LzMXXoP6pCat/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "smi",
+    "stage": 2,
+    "year": 18,
+    "rating": 5900,
+    "name": "\u015amieci",
+    "url": "https://szkopul.edu.pl/problemset/problem/_xzIYb_M_gtd4Vz7x_nvrRE6/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "prz",
+    "stage": 2,
+    "year": 11,
+    "rating": 5900,
+    "name": "Zadanie Przeprawa",
+    "url": "https://szkopul.edu.pl/problemset/problem/cl0MovxJD54oTjw1ZcyMPO95/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sss*",
+    "stage": 2,
+    "year": 32,
+    "rating": 5900,
+    "name": "Sekretna siatka szpiegowska",
+    "url": "https://szkopul.edu.pl/problemset/problem/M5EPzVfvAKwnN31w8f50oiQ9/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_2_sss/"
+  },
+  {
+    "code": "por",
+    "stage": 2,
+    "year": 32,
+    "rating": 5900,
+    "name": "Porz\u0105dki",
+    "url": "https://szkopul.edu.pl/problemset/problem/QKm1pMst03HaHH8jB3defHTE/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_2_por/"
   },
   {
     "code": "kol",
-    "name": "Kolorowy wąż",
-    "omowienie_url": "https://oi.edu.pl/l/oi30_1_kol/",
-    "rating": 800,
+    "stage": 3,
+    "year": 22,
+    "rating": 5900,
+    "name": "Kolekcjoner Bajtemon\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/i_8o_TvZ2QA9MWo4h1PglK0H/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zab",
+    "stage": 3,
+    "year": 17,
+    "rating": 5800,
+    "name": "Zadanie \u017babka",
+    "url": "https://szkopul.edu.pl/problemset/problem/VdGoo4AEt68ZDztfDsJ34iiP/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pil",
+    "stage": 3,
+    "year": 17,
+    "rating": 5800,
+    "name": "Zadanie Piloci",
+    "url": "https://szkopul.edu.pl/problemset/problem/4ZH1h7Wr18Yb7B0L7ym_Km0L/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sum",
+    "stage": 3,
+    "year": 28,
+    "rating": 5800,
+    "name": "Suma liczb pierwszych",
+    "url": "https://szkopul.edu.pl/problemset/problem/8brtPux-IyytS6rOoOR1cJTL/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_sum/"
+  },
+  {
+    "code": "cyk",
+    "stage": 2,
+    "year": 26,
+    "rating": 5800,
+    "name": "Przesuni\u0119cie cykliczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/e86SVYtB-4G3yVTFi2unCZWa/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_2_cyk/"
+  },
+  {
+    "code": "kol*",
+    "stage": 3,
+    "year": 28,
+    "rating": 5800,
+    "name": "Kolekcjoner Bajtemon\u00f3w 2",
+    "url": "https://szkopul.edu.pl/problemset/problem/yI8VISW680r7ktJAPvA5QPkl/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_3_kol/"
+  },
+  {
+    "code": "zaw*",
+    "stage": 2,
+    "year": 24,
+    "rating": 5800,
+    "name": "Zawody sportowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/fYzoFHo_2JRG4FQSt5UPRpn5/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_2_zaw/"
+  },
+  {
+    "code": "cho",
+    "stage": 2,
+    "year": 17,
+    "rating": 5800,
+    "name": "Zadanie Chomiki",
+    "url": "https://szkopul.edu.pl/problemset/problem/mLv0a_y18C5vj5J6jFK2gbwr/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "bra",
+    "stage": 2,
+    "year": 11,
+    "rating": 5800,
+    "name": "Zadanie Bramki",
+    "url": "https://szkopul.edu.pl/problemset/problem/bfCV-HV_B0k8ol9sHwtwRRFV/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "naj",
+    "stage": 2,
+    "year": 13,
+    "rating": 5800,
+    "name": "Zadanie Najazd",
+    "url": "https://szkopul.edu.pl/problemset/problem/ifGPlMtR2muaLl-03rmGj6T8/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pod",
+    "stage": 2,
+    "year": 22,
+    "rating": 5800,
+    "name": "Zadanie Podzia\u0142 naszyjnika",
+    "url": "https://szkopul.edu.pl/problemset/problem/SbvfueoDtZe2DQFHrywTIakc/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zaj",
+    "stage": 2,
+    "year": 23,
+    "rating": 5700,
+    "name": "Zaj\u0105kni\u0119cia",
+    "url": "https://szkopul.edu.pl/problemset/problem/Orc2Z7ti1xLaUUQDT1a6RGR5/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tel*",
+    "stage": 2,
+    "year": 31,
+    "rating": 5700,
+    "name": "Telefony",
+    "url": "https://szkopul.edu.pl/problemset/problem/sKQFffb5Tfi4po8H_iA7dJtI/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_2_tel/"
+  },
+  {
+    "code": "maf",
+    "stage": 2,
+    "year": 15,
+    "rating": 5700,
+    "name": "Zadanie Mafia",
+    "url": "https://szkopul.edu.pl/problemset/problem/l_GoAC3y67fth8byuOouzIsu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kon*",
+    "stage": 2,
+    "year": 33,
+    "rating": 5700,
+    "name": "Kontrwywiad",
+    "url": "https://szkopul.edu.pl/problemset/problem/IdNBiHtkms48GdnUVsFb51Xz/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_2_kon/"
+  },
+  {
+    "code": "arm*",
+    "stage": 2,
+    "year": 29,
+    "rating": 5700,
+    "name": "Armia klon\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/gxeCvLD1xW1t-Y33bbC0n3wZ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_2_arm/"
+  },
+  {
+    "code": "kol",
+    "stage": 2,
+    "year": 26,
+    "rating": 5700,
+    "name": "Kolacje",
+    "url": "https://szkopul.edu.pl/problemset/problem/CACYTyPO4YJxyZzNumr0zr5e/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_2_kol/"
+  },
+  {
+    "code": "lan",
+    "stage": 3,
+    "year": 20,
+    "rating": 5700,
+    "name": "Zadanie \u0141a\u0144cuch kolorowy",
+    "url": "https://szkopul.edu.pl/problemset/problem/MAWN1VdLdXO29VvrVYuYxQyw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kon",
+    "stage": 2,
+    "year": 16,
+    "rating": 5700,
+    "name": "Zadanie Konduktor",
+    "url": "https://szkopul.edu.pl/problemset/problem/PSqCh5o1-Gyl1WaQSGXjxkZN/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mro",
+    "stage": 3,
+    "year": 21,
+    "rating": 5700,
+    "name": "Zadanie Mrowisko",
+    "url": "https://szkopul.edu.pl/problemset/problem/J5f8YHtUsaMdtOdfx0QoHKe0/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "met*",
+    "stage": 3,
+    "year": 26,
+    "rating": 5700,
+    "name": "Metro",
+    "url": "https://szkopul.edu.pl/problemset/problem/hxMnCQMERV9OY1QwAdEXxQFy/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_met/"
+  },
+  {
+    "code": "log*",
+    "stage": 2,
+    "year": 22,
+    "rating": 5600,
+    "name": "Zadanie Logistyka",
+    "url": "https://szkopul.edu.pl/problemset/problem/ShrCwRqlzMKLBb269GkVbWg_/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zdj",
+    "stage": 2,
+    "year": 28,
+    "rating": 5600,
+    "name": "Zdj\u0119cia krasnali",
+    "url": "https://szkopul.edu.pl/problemset/problem/GfCNwxdYubiS1Nlnb_h7VkJW/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_2_zdj/"
+  },
+  {
+    "code": "meg",
+    "stage": 2,
+    "year": 14,
+    "rating": 5600,
+    "name": "Zadanie Megalopolis",
+    "url": "https://szkopul.edu.pl/problemset/problem/R6kgLB2Xz3fsLFYKA-4P9fzp/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "swi*",
+    "stage": 2,
+    "year": 23,
+    "rating": 5600,
+    "name": "\u015awi\u0105teczny \u0142a\u0144cuch",
+    "url": "https://szkopul.edu.pl/problemset/problem/cSa80AKpjHR8FlWE4BCpLGT3/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pra",
+    "stage": 3,
+    "year": 23,
+    "rating": 5600,
+    "name": "Pracowity Ja\u015b",
+    "url": "https://szkopul.edu.pl/problemset/problem/_cVmDXXn2TjF0dF1rW6eazA0/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "baj",
+    "stage": 3,
+    "year": 20,
+    "rating": 5600,
+    "name": "Zadanie Bajtokomputer",
+    "url": "https://szkopul.edu.pl/problemset/problem/3GXkVUEnWNZRn2C2VpX2uKmq/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sum",
+    "stage": 2,
+    "year": 12,
+    "rating": 5600,
+    "name": "Zadanie Sumy Fibonacciego",
+    "url": "https://szkopul.edu.pl/problemset/problem/_GoRDDGH89PXymI3w4xr0WeV/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wak*",
+    "stage": 2,
+    "year": 27,
+    "rating": 5600,
+    "name": "Wakacje Bajtazara",
+    "url": "https://szkopul.edu.pl/problemset/problem/pXcijJbDyC_jRAjkoxBH9sCO/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_2_wak/"
+  },
+  {
+    "code": "dro",
+    "stage": 2,
+    "year": 23,
+    "rating": 5600,
+    "name": "Drogi zmiennokierunkowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/9TaxfuNdAv2FPpQ6PeB-vlti/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gra",
+    "stage": 3,
+    "year": 17,
+    "rating": 5600,
+    "name": "Zadanie Gra w minima",
+    "url": "https://szkopul.edu.pl/problemset/problem/zGq2aLbEYfP96wuSl8SSYSGs/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ple",
+    "stage": 2,
+    "year": 28,
+    "rating": 5600,
+    "name": "Pakowanie plecaka",
+    "url": "https://szkopul.edu.pl/problemset/problem/LRxIzCCc5Nn4UvWV514zro4a/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_2_ple/"
+  },
+  {
+    "code": "trz",
+    "stage": 2,
+    "year": 22,
+    "rating": 5600,
+    "name": "Zadanie Trzy Wie\u017ce",
+    "url": "https://szkopul.edu.pl/problemset/problem/Grfouq9u3g_TYktFXO2sNjCU/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "rpk",
     "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/GzVKpGwP7huOf_gNK4ZnIPn1/site/",
-    "year": 30
+    "year": 33,
+    "rating": 5600,
+    "name": "Rozwi\u0105zanie pokojowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/WeC3HofRF1EkrFRGviKlB2az/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_rpk/"
+  },
+  {
+    "code": "wil",
+    "stage": 3,
+    "year": 22,
+    "rating": 5600,
+    "name": "Zadanie Wilcze do\u0142y",
+    "url": "https://szkopul.edu.pl/problemset/problem/07Q0fFk7fU2TmGr6wpPeDCZj/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ana",
+    "stage": 2,
+    "year": 32,
+    "rating": 5600,
+    "name": "Podzia\u0142 na anagramy",
+    "url": "https://szkopul.edu.pl/problemset/problem/147B4xwesQFef6eQCa0daM_t/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_2_ana/"
+  },
+  {
+    "code": "gra",
+    "stage": 1,
+    "year": 11,
+    "rating": 5500,
+    "name": "Zadanie Gra",
+    "url": "https://szkopul.edu.pl/problemset/problem/n-nVHgHyiFCIDsAF_bhQbERH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wys",
+    "stage": 3,
+    "year": 26,
+    "rating": 5500,
+    "name": "Wy\u015bcigi",
+    "url": "https://szkopul.edu.pl/problemset/problem/S8phA644ooC9arh6FhXzvbiH/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_3_wys/"
+  },
+  {
+    "code": "kon",
+    "stage": 2,
+    "year": 20,
+    "rating": 5500,
+    "name": "Konewka",
+    "url": "https://szkopul.edu.pl/problemset/problem/_QmEe3QujrdvoUaXdnKGIc2I/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "bom",
+    "stage": 2,
+    "year": 29,
+    "rating": 5500,
+    "name": "Bomberman",
+    "url": "https://szkopul.edu.pl/problemset/problem/MfTrGDTrlrVX21vwwhgsjaLv/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_2_bom/"
+  },
+  {
+    "code": "roz",
+    "stage": 2,
+    "year": 18,
+    "rating": 5500,
+    "name": "R\u00f3\u017cnica",
+    "url": "https://szkopul.edu.pl/problemset/problem/ElDZtvfzCl9Sj2lC1sAKG0dU/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "luk",
+    "stage": 2,
+    "year": 20,
+    "rating": 5500,
+    "name": "Zadanie \u0141uk triumfalny",
+    "url": "https://szkopul.edu.pl/problemset/problem/jgCcEjQu3kdpM4BmxA6GujfX/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "prz",
+    "stage": 1,
+    "year": 16,
+    "rating": 5500,
+    "name": "Zadanie Przyspieszenie algorytmu",
+    "url": "https://szkopul.edu.pl/problemset/problem/7eeXpvQc5tZR6a1tnFr48dy_/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dwu",
+    "stage": 2,
+    "year": 33,
+    "rating": 5500,
+    "name": "Dwukolorowe drzewo",
+    "url": "https://szkopul.edu.pl/problemset/problem/8AZqLg3upOMpqfRyarndoGwY/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_2_dwu/"
+  },
+  {
+    "code": "zyw",
+    "stage": 3,
+    "year": 23,
+    "rating": 5500,
+    "name": "\u017bywop\u0142ot",
+    "url": "https://szkopul.edu.pl/problemset/problem/dABzva_j1-BvzKMsyxkuRoue/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "arc",
+    "stage": 2,
+    "year": 16,
+    "rating": 5500,
+    "name": "Architekci",
+    "url": "https://szkopul.edu.pl/problemset/problem/UUJOY-zNg3myEsDzzBmvdMKT/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tem",
+    "stage": 2,
+    "year": 18,
+    "rating": 5500,
+    "name": "Temperatura",
+    "url": "https://szkopul.edu.pl/problemset/problem/6sGsrkO-SrmtogJ7u3RIOj3f/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kar*",
+    "stage": 2,
+    "year": 21,
+    "rating": 5400,
+    "name": "Zadanie Karty",
+    "url": "https://szkopul.edu.pl/problemset/problem/EHW4BOJee7VD-R9MaDAokZ6O/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lic",
+    "stage": 2,
+    "year": 31,
+    "rating": 5400,
+    "name": "Liczniki",
+    "url": "https://szkopul.edu.pl/problemset/problem/9Xg3SiF9DZ-Xn65OWbu9B42J/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_2_lic/"
+  },
+  {
+    "code": "wyk",
+    "stage": 2,
+    "year": 33,
+    "rating": 5400,
+    "name": "Wykaz dr\u00f3g",
+    "url": "https://szkopul.edu.pl/problemset/problem/gXVOzwn9b8K6dXwGJMDCbqX_/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_2_wyk/"
+  },
+  {
+    "code": "pro*",
+    "stage": 2,
+    "year": 28,
+    "rating": 5400,
+    "name": "Projekt planszy",
+    "url": "https://szkopul.edu.pl/problemset/problem/tFYVKjavLmyczkxMH7WFewXe/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_2_pro/"
+  },
+  {
+    "code": "roz*",
+    "stage": 2,
+    "year": 26,
+    "rating": 5400,
+    "name": "Rozliczenia",
+    "url": "https://szkopul.edu.pl/problemset/problem/7feyJYY7uz_g6iGLS_QPwJVG/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_2_roz/"
+  },
+  {
+    "code": "klo",
+    "stage": 2,
+    "year": 17,
+    "rating": 5400,
+    "name": "Zadanie Klocki",
+    "url": "https://szkopul.edu.pl/problemset/problem/wo13yRw8_nKGgEjCxpM_DlK_/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kon",
+    "stage": 2,
+    "year": 24,
+    "rating": 5400,
+    "name": "Kontenery",
+    "url": "https://szkopul.edu.pl/problemset/problem/oNnWY6ZuzzhvG-jCmijiXkIk/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_2_kon/"
+  },
+  {
+    "code": "poj",
+    "stage": 2,
+    "year": 31,
+    "rating": 5400,
+    "name": "Pojemniki",
+    "url": "https://szkopul.edu.pl/problemset/problem/_uloh99GgCTwxZ0LQVb33ys7/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_2_poj/"
+  },
+  {
+    "code": "ban",
+    "stage": 2,
+    "year": 12,
+    "rating": 5300,
+    "name": "Zadanie Banknoty",
+    "url": "https://szkopul.edu.pl/problemset/problem/ucULQRwTgKsiCRWkf0t9GoqH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "row*",
+    "stage": 3,
+    "year": 23,
+    "rating": 5300,
+    "name": "R\u00f3wnowa\u017cne programy",
+    "url": "https://szkopul.edu.pl/problemset/problem/SlqBmJqSmy7cVbTMEIVt3kyp/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mor",
+    "stage": 2,
+    "year": 20,
+    "rating": 5300,
+    "name": "Zadanie Morskie opowie\u015bci",
+    "url": "https://szkopul.edu.pl/problemset/problem/CfSEK4ACOcAPaAfX29Fp7Tud/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "grz*",
+    "stage": 2,
+    "year": 14,
+    "rating": 5300,
+    "name": "Zadanie Grzbiety i doliny",
+    "url": "https://szkopul.edu.pl/problemset/problem/RKzLhsYuZBU0mnGt_kXeixFR/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zer*",
+    "stage": 3,
+    "year": 29,
+    "rating": 5300,
+    "name": "Zera i jedynki",
+    "url": "https://szkopul.edu.pl/problemset/problem/O8s92dZUIyVOtzxC0mdMS-xf/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_3_zer/"
+  },
+  {
+    "code": "bon",
+    "stage": 2,
+    "year": 19,
+    "rating": 5300,
+    "name": "Zadanie Bony",
+    "url": "https://szkopul.edu.pl/problemset/problem/Y2sHfxzqdwT7qKzabT0fzmlB/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pla",
+    "stage": 2,
+    "year": 28,
+    "rating": 5300,
+    "name": "Pla\u017cowicze",
+    "url": "https://szkopul.edu.pl/problemset/problem/mSKiDD4jrokeNO__pazg6BaF/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_2_pla/"
+  },
+  {
+    "code": "cza",
+    "stage": 1,
+    "year": 22,
+    "rating": 5300,
+    "name": "Zadanie Czarnoksi\u0119\u017cnicy okr\u0105g\u0142ego sto\u0142u",
+    "url": "https://szkopul.edu.pl/problemset/problem/fuTBSUcQ2U9sVPYJUDI4JwIe/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tel",
+    "stage": 2,
+    "year": 25,
+    "rating": 5300,
+    "name": "Przeka\u017aniki telekomunikacyjne",
+    "url": "https://szkopul.edu.pl/problemset/problem/GmAagCBetbskP0qiKlgVd-6A/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_2_tel/"
+  },
+  {
+    "code": "str",
+    "stage": 2,
+    "year": 24,
+    "rating": 5300,
+    "name": "Strajki",
+    "url": "https://szkopul.edu.pl/problemset/problem/lR_LabSUC2n7EMmDHpw-wk_b/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_2_str/"
+  },
+  {
+    "code": "pod",
+    "stage": 1,
+    "year": 26,
+    "rating": 5200,
+    "name": "Podci\u0105gi",
+    "url": "https://szkopul.edu.pl/problemset/problem/6YZi3T3LFlZYgr3oZ5iUOrRc/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "prz",
+    "stage": 1,
+    "year": 27,
+    "rating": 5200,
+    "name": "Przedszkole",
+    "url": "https://szkopul.edu.pl/problemset/problem/owcaRjm1cAGxst32bd_-elx6/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_1_prz/"
+  },
+  {
+    "code": "roz",
+    "stage": 2,
+    "year": 19,
+    "rating": 5200,
+    "name": "Zadanie Rozk\u0142ad Fibonacciego",
+    "url": "https://szkopul.edu.pl/problemset/problem/w1QbhPufazp-sH6X-u4pTnNu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ant*",
+    "stage": 2,
+    "year": 17,
+    "rating": 5200,
+    "name": "Zadanie Antysymetria",
+    "url": "https://szkopul.edu.pl/problemset/problem/kBgruExq9qEwLJY2oQIAFnnj/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "par",
+    "stage": 3,
+    "year": 23,
+    "rating": 5100,
+    "name": "Parada",
+    "url": "https://szkopul.edu.pl/problemset/problem/1QaUWE_ePAmitZjgAszOVD1U/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "atr",
+    "stage": 1,
+    "year": 14,
+    "rating": 5100,
+    "name": "Zadanie Atrakcje turystyczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/TxxUBl3G5gr0q4jFuWQah3tr/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "szn",
+    "stage": 1,
+    "year": 11,
+    "rating": 5000,
+    "name": "Zadanie Sznurki",
+    "url": "https://szkopul.edu.pl/problemset/problem/NErcM2BwzuaZlcj9bIMblIXf/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "prz",
+    "stage": 2,
+    "year": 21,
+    "rating": 5000,
+    "name": "Zadanie Przest\u0119pcy",
+    "url": "https://szkopul.edu.pl/problemset/problem/bobLSP2Wo3SQjakifBIQhXlq/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dro",
+    "stage": 2,
+    "year": 25,
+    "rating": 4900,
+    "name": "Drogi rowerowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/aKKSmtjWTtDOEHDqnmQ3-eAA/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_2_dro/"
+  },
+  {
+    "code": "pta",
+    "stage": 2,
+    "year": 21,
+    "rating": 4900,
+    "name": "Zadanie Ptaszek",
+    "url": "https://szkopul.edu.pl/problemset/problem/A3QYXKEiRLgKerciOwA_lbCD/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pro",
+    "stage": 2,
+    "year": 33,
+    "rating": 4900,
+    "name": "Prognoza pogody",
+    "url": "https://szkopul.edu.pl/problemset/problem/up5Q4-UPi107yM0HUxKKoMno/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_2_pro/"
+  },
+  {
+    "code": "gwi",
+    "stage": 2,
+    "year": 26,
+    "rating": 4900,
+    "name": "Gwiazdy",
+    "url": "https://szkopul.edu.pl/problemset/problem/vE94xK5yr-lSfcAMD3IKFd7F/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_2_gwi/"
+  },
+  {
+    "code": "kol",
+    "stage": 1,
+    "year": 17,
+    "rating": 4900,
+    "name": "Kolej",
+    "url": "https://szkopul.edu.pl/problemset/problem/TJVrS_hRC8W5Q6ZBW6mETAIm/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tet",
+    "stage": 1,
+    "year": 13,
+    "rating": 4900,
+    "name": "Zadanie Tetris 3D",
+    "url": "https://szkopul.edu.pl/problemset/problem/D9aSwiadvncF890pdhV7jwrg/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lic",
+    "stage": 2,
+    "year": 29,
+    "rating": 4800,
+    "name": "Liczby wzgl\u0119dnie pierwsze",
+    "url": "https://szkopul.edu.pl/problemset/problem/kQ5ExYNkFhx3K2FvVuXAAbn4/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_2_lic/"
+  },
+  {
+    "code": "tar",
+    "stage": 1,
+    "year": 34,
+    "rating": 4800,
+    "name": "Tartak",
+    "url": "https://szkopul.edu.pl/problemset/problem/oNQuV02p3aBcxWh_ESS1Wyhl/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "osi",
+    "stage": 2,
+    "year": 26,
+    "rating": 4800,
+    "name": "Osiedla",
+    "url": "https://szkopul.edu.pl/problemset/problem/nldsb4EW1YuZykBlf4lcZL1Y/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi26_2_osi/"
+  },
+  {
+    "code": "mar",
+    "stage": 2,
+    "year": 27,
+    "rating": 4800,
+    "name": "Marudny Bajtazar",
+    "url": "https://szkopul.edu.pl/problemset/problem/kvwWom2nxVBqipEfeiMtidn5/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_2_mar/"
+  },
+  {
+    "code": "str",
+    "stage": 1,
+    "year": 16,
+    "rating": 4800,
+    "name": "Zadanie Stra\u017c po\u017carna",
+    "url": "https://szkopul.edu.pl/problemset/problem/OmAdBMdlHd5hRiajniHTQ_ay/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gan",
+    "stage": 1,
+    "year": 28,
+    "rating": 4700,
+    "name": "Gang Biciak\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/v7LhQdIK3z6mWSVH4I7F266w/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_1_gan/"
+  },
+  {
+    "code": "nim",
+    "stage": 1,
+    "year": 23,
+    "rating": 4700,
+    "name": "Nim z utrudnieniem",
+    "url": "https://szkopul.edu.pl/problemset/problem/X6IwPa2H9FSd3Ly6bYp5t8Vu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "nad",
+    "stage": 1,
+    "year": 23,
+    "rating": 4700,
+    "name": "Nadajniki",
+    "url": "https://szkopul.edu.pl/problemset/problem/sKmyIHBMNi9EV3WO6GQ4xoFt/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "rob",
+    "stage": 1,
+    "year": 15,
+    "rating": 4600,
+    "name": "Zadanie Robinson",
+    "url": "https://szkopul.edu.pl/problemset/problem/hVPYFmpMCIzEkFTlhhIjXh8x/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "stu",
+    "stage": 1,
+    "year": 19,
+    "rating": 4600,
+    "name": "Zadanie Studnia",
+    "url": "https://szkopul.edu.pl/problemset/problem/3oC6jWN7HZAUhEGLlHdF_ci2/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "cen",
+    "stage": 1,
+    "year": 20,
+    "rating": 4600,
+    "name": "Zadanie Cennik",
+    "url": "https://szkopul.edu.pl/problemset/problem/VhUz-fNNGqUZBRoF9lNSvXTH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "naj",
+    "stage": 1,
+    "year": 17,
+    "rating": 4500,
+    "name": "Zadanie Najdzielniejszy dzielnik",
+    "url": "https://szkopul.edu.pl/problemset/problem/9G-lSeJl2QmOnKQprRR4ZJZv/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gas",
+    "stage": 1,
+    "year": 16,
+    "rating": 4400,
+    "name": "Zadanie Ga\u015bnice",
+    "url": "https://szkopul.edu.pl/problemset/problem/b6w9exQhg7_bIqOTUqj3cTGk/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "drz",
+    "stage": 1,
+    "year": 14,
+    "rating": 4300,
+    "name": "Drzewa",
+    "url": "https://szkopul.edu.pl/problemset/problem/Tct-kFAFTSZv6u50PBByDUcd/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "nwd",
+    "stage": 1,
+    "year": 34,
+    "rating": 4300,
+    "name": "NWD",
+    "url": "https://szkopul.edu.pl/problemset/problem/gefe8WDdgpUnv1IX1WnYka1r/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sat",
+    "stage": 1,
+    "year": 31,
+    "rating": 4300,
+    "name": "Satelity",
+    "url": "https://szkopul.edu.pl/problemset/problem/kYW97ajRnzxJTEiwcPC-zbmV/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_1_sat/"
+  },
+  {
+    "code": "mul",
+    "stage": 1,
+    "year": 20,
+    "rating": 4200,
+    "name": "Zadanie Multidrink",
+    "url": "https://szkopul.edu.pl/problemset/problem/qTyTcqB4JV8uG6paGHvWQ4j7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kor",
+    "stage": 1,
+    "year": 23,
+    "rating": 4200,
+    "name": "Korale",
+    "url": "https://szkopul.edu.pl/problemset/problem/z8Vva6nazo2Cy3CF67kT6IWe/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zab",
+    "stage": 1,
+    "year": 13,
+    "rating": 4200,
+    "name": "Zadanie \u017baby",
+    "url": "https://szkopul.edu.pl/problemset/problem/5hnEhBuzeaq8gh75EO6JLoaw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "szk",
+    "stage": 1,
+    "year": 15,
+    "rating": 4200,
+    "name": "Szklana pu\u0142apka",
+    "url": "https://szkopul.edu.pl/problemset/problem/G3047yb3rTWSSUUbu_r8Wutu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zap",
+    "stage": 1,
+    "year": 14,
+    "rating": 4200,
+    "name": "Zadanie Zapytania",
+    "url": "https://szkopul.edu.pl/problemset/problem/jupOcVgvt8AHXiplqTsZiitW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pun",
+    "stage": 1,
+    "year": 12,
+    "rating": 4100,
+    "name": "Zadanie Punkty",
+    "url": "https://szkopul.edu.pl/problemset/problem/wndbYci1lmy9chZeakAMM85N/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "odl",
+    "stage": 1,
+    "year": 19,
+    "rating": 4100,
+    "name": "Zadanie Odleg\u0142o\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/oK44vqt7NCKfz0ABHGh4gfAT/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zbo",
+    "stage": 1,
+    "year": 30,
+    "rating": 4100,
+    "name": "Zbo\u017ce",
+    "url": "https://szkopul.edu.pl/problemset/problem/mTIclw457_QBtRPC4pG2tgg7/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_1_zbo/"
+  },
+  {
+    "code": "kon",
+    "stage": 1,
+    "year": 18,
+    "rating": 4100,
+    "name": "Zadanie Konspiracja",
+    "url": "https://szkopul.edu.pl/problemset/problem/-Q4lH1UCWU8G3YE94ez0AK30/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "nie",
+    "stage": 1,
+    "year": 26,
+    "rating": 4100,
+    "name": "Niedba\u0142o\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/PIWHXi6DUtOUJJ0Z2KFUCuYI/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pis",
+    "stage": 1,
+    "year": 27,
+    "rating": 4000,
+    "name": "Pisarze",
+    "url": "https://szkopul.edu.pl/problemset/problem/v2Y2_UW56ENMcbwP22tkTb7a/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_1_pis/"
+  },
+  {
+    "code": "tur",
+    "stage": 1,
+    "year": 24,
+    "rating": 4000,
+    "name": "Turysta",
+    "url": "https://szkopul.edu.pl/problemset/problem/kqBM3UKWL-qlFiXIOxPXL35m/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_1_tur/"
+  },
+  {
+    "code": "bit",
+    "stage": 1,
+    "year": 32,
+    "rating": 4000,
+    "name": "Bitada",
+    "url": "https://szkopul.edu.pl/problemset/problem/wOKsnzwNqHqXqiX6m3AkufgX/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_bit/"
+  },
+  {
+    "code": "wyp",
+    "stage": 1,
+    "year": 30,
+    "rating": 3900,
+    "name": "Wyprzedzanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/uYSQBbTHBiOOoTSIPGvYAjoZ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_1_wyp/"
+  },
+  {
+    "code": "roz",
+    "stage": 1,
+    "year": 25,
+    "rating": 3900,
+    "name": "R\u00f3\u017cnorodno\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/eHGwrk9xShVF-z_2f7K4Yyb_/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_1_roz/"
+  },
+  {
+    "code": "pio",
+    "stage": 1,
+    "year": 18,
+    "rating": 3800,
+    "name": "Zadanie Piorunochron",
+    "url": "https://szkopul.edu.pl/problemset/problem/hzxAdvHhKxBD5duTnQYNiRwW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ukl",
+    "stage": 1,
+    "year": 29,
+    "rating": 3800,
+    "name": "Uk\u0142adanie kart",
+    "url": "https://szkopul.edu.pl/problemset/problem/K5Ias1qqQ4YUqHd8dj6GMPFl/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_1_ukl/"
+  },
+  {
+    "code": "kin",
+    "stage": 1,
+    "year": 22,
+    "rating": 3700,
+    "name": "Zadanie Kinoman",
+    "url": "https://szkopul.edu.pl/problemset/problem/k-RYEjhwNTo_XdaCidXQUGMU/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kor",
+    "stage": 1,
+    "year": 17,
+    "rating": 3700,
+    "name": "Zadanie Korale",
+    "url": "https://szkopul.edu.pl/problemset/problem/6x4-Pmy-UoyrQpi19NsAz6Rn/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kas",
+    "stage": 1,
+    "year": 32,
+    "rating": 3600,
+    "name": "Kasyno",
+    "url": "https://szkopul.edu.pl/problemset/problem/ypg8JeDVvTf7vEUypRZ2LxiZ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_kas/"
+  },
+  {
+    "code": "prz",
+    "stage": 1,
+    "year": 31,
+    "rating": 3600,
+    "name": "Przyciski",
+    "url": "https://szkopul.edu.pl/problemset/problem/eQ4z7Bnhqsl67nKb_NlISLNZ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_1_prz/"
+  },
+  {
+    "code": "prz",
+    "stage": 1,
+    "year": 18,
+    "rating": 3600,
+    "name": "Zadanie Przek\u0142adanka",
+    "url": "https://szkopul.edu.pl/problemset/problem/n6S4y9QrbGqYUz64e2O-OV7D/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "biu",
+    "stage": 1,
+    "year": 14,
+    "rating": 3500,
+    "name": "Zadanie Biura",
+    "url": "https://szkopul.edu.pl/problemset/problem/9k-oNM_F-2na0A-IWrUtQ0I7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dru",
+    "stage": 1,
+    "year": 29,
+    "rating": 3500,
+    "name": "Druk",
+    "url": "https://szkopul.edu.pl/problemset/problem/dezxXQ3SlwzbEWu-DGbPqPY9/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_1_dru/"
+  },
+  {
+    "code": "pro",
+    "stage": 1,
+    "year": 13,
+    "rating": 3400,
+    "name": "Zadanie Profesor Szu",
+    "url": "https://szkopul.edu.pl/problemset/problem/mBGR2EV0zVOpK9nHSlOL0aNr/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pcb",
+    "stage": 1,
+    "year": 34,
+    "rating": 3400,
+    "name": "PCB",
+    "url": "https://szkopul.edu.pl/problemset/problem/iMOhQnToi7TpLt2FBHIB0yuu/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kwa",
+    "stage": 1,
+    "year": 22,
+    "rating": 3400,
+    "name": "Zadanie Kwadraty",
+    "url": "https://szkopul.edu.pl/problemset/problem/VeQ6A1Xb8DUSlbUb8eQncsFX/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kur",
+    "stage": 1,
+    "year": 21,
+    "rating": 3400,
+    "name": "Zadanie Kurierzy",
+    "url": "https://szkopul.edu.pl/problemset/problem/u14-MJgItr5hoHh2c0EBzDmS/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ran",
+    "stage": 1,
+    "year": 19,
+    "rating": 3400,
+    "name": "Zadanie Randka",
+    "url": "https://szkopul.edu.pl/problemset/problem/gIvRmapl7sX6di87092Rmjdw/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "cza",
+    "stage": 1,
+    "year": 31,
+    "rating": 3300,
+    "name": "CzatBBB",
+    "url": "https://szkopul.edu.pl/problemset/problem/R-s87nyFFh8WR12UGiJz_5Ii/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_1_cza/"
+  },
+  {
+    "code": "prz",
+    "stage": 1,
+    "year": 33,
+    "rating": 3300,
+    "name": "Przegl\u0105darka internetowa",
+    "url": "https://szkopul.edu.pl/problemset/problem/85EZxXkAIIDTTesxBDBh-g9l/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_prz/"
+  },
+  {
+    "code": "pom",
+    "stage": 1,
+    "year": 27,
+    "rating": 3300,
+    "name": "Pomniejszenie",
+    "url": "https://szkopul.edu.pl/problemset/problem/K7FKfwLplcsjx-o-BYnJq3b1/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_1_pom/"
+  },
+  {
+    "code": "zaw",
+    "stage": 1,
+    "year": 11,
+    "rating": 3300,
+    "name": "Zadanie Zawody",
+    "url": "https://szkopul.edu.pl/problemset/problem/UiDG8sd_wsS2RfUPL3zQQ1XW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "spr",
+    "stage": 1,
+    "year": 32,
+    "rating": 3300,
+    "name": "Sprawiedliwy podzia\u0142",
+    "url": "https://szkopul.edu.pl/problemset/problem/aKBekEIo5lK0oSLz2UF4F_d9/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_spr/"
+  },
+  {
+    "code": "zds",
+    "stage": 1,
+    "year": 34,
+    "rating": 3300,
+    "name": "Zda\u0107 semestr",
+    "url": "https://szkopul.edu.pl/problemset/problem/blU9BvjSk9lEJu3StZ_gcxxF/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "osi",
+    "stage": 1,
+    "year": 14,
+    "rating": 3200,
+    "name": "Zadanie Osie symetrii",
+    "url": "https://szkopul.edu.pl/problemset/problem/ERkPm5ZV8stQhX8u7-1D5_ES/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "klo",
+    "stage": 1,
+    "year": 15,
+    "rating": 3100,
+    "name": "Klocki",
+    "url": "https://szkopul.edu.pl/problemset/problem/MLVFQImTjM2RXOsqtEq2gw_y/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "clo",
+    "stage": 1,
+    "year": 15,
+    "rating": 3100,
+    "name": "Zadanie C\u0142o",
+    "url": "https://szkopul.edu.pl/problemset/problem/ptF7RsWMiiMdzzZWt5BKFAnT/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "rob",
+    "stage": 1,
+    "year": 26,
+    "rating": 3100,
+    "name": "Robocik",
+    "url": "https://szkopul.edu.pl/problemset/problem/p4hlBS7BwoH_rymSj2wtb5_J/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "gra",
+    "stage": 1,
+    "year": 28,
+    "rating": 3000,
+    "name": "Gra platformowa",
+    "url": "https://szkopul.edu.pl/problemset/problem/UglLG7z6s5FUkEY21SCW3swi/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_1_gra/"
+  },
+  {
+    "code": "las",
+    "stage": 1,
+    "year": 22,
+    "rating": 3000,
+    "name": "Zadanie \u0141asuchy",
+    "url": "https://szkopul.edu.pl/problemset/problem/Hj7Ko64-xPs_FrzJ4WucMde9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "sko",
+    "stage": 1,
+    "year": 12,
+    "rating": 3000,
+    "name": "Zadanie Skoczki",
+    "url": "https://szkopul.edu.pl/problemset/problem/3BGAy8SxgAh6ZUiC_GwpDKxh/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ukl",
+    "stage": 1,
+    "year": 27,
+    "rating": 3000,
+    "name": "Uk\u0142ad scalony",
+    "url": "https://szkopul.edu.pl/problemset/problem/Pc6EAN80QSM9M34nmz_RtjtI/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_1_ukl/"
+  },
+  {
+    "code": "nww",
+    "stage": 1,
+    "year": 27,
+    "rating": 2900,
+    "name": "Najmniejsza wsp\u00f3lna wielokrotno\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/nYCgpBEkq_hw9S-QaoEOOKCI/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi27_1_nww/"
+  },
+  {
+    "code": "pio",
+    "stage": 1,
+    "year": 25,
+    "rating": 2900,
+    "name": "Pionek",
+    "url": "https://szkopul.edu.pl/problemset/problem/NZSCUwz2ACePsBKuVCIVzrRt/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pio/"
+  },
+  {
+    "code": "laz",
+    "stage": 1,
+    "year": 33,
+    "rating": 2900,
+    "name": "\u0141azik kosmiczny",
+    "url": "https://szkopul.edu.pl/problemset/problem/0zPKHCR0LnWRqx-IQl07R3HC/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_laz/"
+  },
+  {
+    "code": "par",
+    "stage": 1,
+    "year": 26,
+    "rating": 2900,
+    "name": "Para naszyjnik\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/OtqvpeGnW8TDwTXsatPekUcF/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pow",
+    "stage": 1,
+    "year": 25,
+    "rating": 2800,
+    "name": "Pow\u00f3d\u017a",
+    "url": "https://szkopul.edu.pl/problemset/problem/xCiDtZ0ZX70fyac1Sav8d37J/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pow/"
+  },
+  {
+    "code": "liz",
+    "stage": 1,
+    "year": 18,
+    "rating": 2800,
+    "name": "Zadanie Lizak",
+    "url": "https://szkopul.edu.pl/problemset/problem/AWhdD7i4V7mupdKWVtpgfGSM/site/",
+    "omowienie_url": null
   },
   {
     "code": "usu",
-    "name": "Usuwanie",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_usu/",
-    "rating": 800,
     "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/W8B2SfdW3eGzE3n-vOuHrT3W/site/",
-    "year": 32
+    "year": 20,
+    "rating": 2800,
+    "name": "Zadanie Usuwanka",
+    "url": "https://szkopul.edu.pl/problemset/problem/WXorPFSPZwmWfJWy1GSuJ9QD/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "mon",
+    "stage": 1,
+    "year": 29,
+    "rating": 2800,
+    "name": "Monta\u017cysta",
+    "url": "https://szkopul.edu.pl/problemset/problem/oyn0rTJ97w-M1zXYEWD-ScnN/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_1_mon/"
+  },
+  {
+    "code": "kam",
+    "stage": 1,
+    "year": 16,
+    "rating": 2700,
+    "name": "Zadanie Kamyki",
+    "url": "https://szkopul.edu.pl/problemset/problem/Ih7AP4H11ARFeeV2nDSeZlQG/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "hot",
+    "stage": 1,
+    "year": 21,
+    "rating": 2700,
+    "name": "Zadanie Hotele",
+    "url": "https://szkopul.edu.pl/problemset/problem/3_L6ZY7G-HX2CT7tYvkio8wH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "klo",
+    "stage": 1,
+    "year": 21,
+    "rating": 2700,
+    "name": "Zadanie Klocki",
+    "url": "https://szkopul.edu.pl/problemset/problem/0Zmxq4x0eoOFjuX1-BEK9-qA/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "lic",
+    "stage": 1,
+    "year": 28,
+    "rating": 2700,
+    "name": "Licznik d\u0142ugu",
+    "url": "https://szkopul.edu.pl/problemset/problem/w3anjkOGa2eMEBt_-GYEosat/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_1_lic/"
+  },
+  {
+    "code": "par",
+    "stage": 1,
+    "year": 23,
+    "rating": 2700,
+    "name": "Park wodny",
+    "url": "https://szkopul.edu.pl/problemset/problem/70I-ks8dXjgq3xwzRzLV1w4p/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "dos",
+    "stage": 1,
+    "year": 33,
+    "rating": 2700,
+    "name": "Dostawy",
+    "url": "https://szkopul.edu.pl/problemset/problem/xK8Nwxsp_J6k2H63B_YJRWtH/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_dos/"
+  },
+  {
+    "code": "ban",
+    "stage": 1,
+    "year": 12,
+    "rating": 2600,
+    "name": "Bankomat",
+    "url": "https://szkopul.edu.pl/problemset/problem/hsjAImVbRitFug_CJiZ4Kzdn/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zap",
+    "stage": 1,
+    "year": 31,
+    "rating": 2600,
+    "name": "Zapobiegliwy student",
+    "url": "https://szkopul.edu.pl/problemset/problem/CNaWaG3_YWfd96Qi6T36RnO0/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_1_zap/"
+  },
+  {
+    "code": "okr",
+    "stage": 1,
+    "year": 13,
+    "rating": 2500,
+    "name": "Zadanie Okresy s\u0142\u00f3w",
+    "url": "https://szkopul.edu.pl/problemset/problem/d5ZNN_brr5VUd_EG9OuvsTan/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "bar",
+    "stage": 1,
+    "year": 21,
+    "rating": 2500,
+    "name": "Zadanie Bar sa\u0142atkowy",
+    "url": "https://szkopul.edu.pl/problemset/problem/7xybSzndMlQ8nWLZZsMTcM9C/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "imp",
+    "stage": 1,
+    "year": 29,
+    "rating": 2500,
+    "name": "Impreza krasnali",
+    "url": "https://szkopul.edu.pl/problemset/problem/U9UaVfIMEFZCU5M6RpvcylQT/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_1_imp/"
+  },
+  {
+    "code": "szp",
+    "stage": 1,
+    "year": 11,
+    "rating": 2500,
+    "name": "Zadanie Szpiedzy",
+    "url": "https://szkopul.edu.pl/problemset/problem/RiTxbbjmgXZ84FuD9qo15Aq8/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tak",
+    "stage": 1,
+    "year": 20,
+    "rating": 2400,
+    "name": "Zadanie Taks\u00f3wki",
+    "url": "https://szkopul.edu.pl/problemset/problem/Sa5HmhgGMPHhB6qXqPv1asrE/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pla",
+    "stage": 1,
+    "year": 25,
+    "rating": 2400,
+    "name": "Plan metra",
+    "url": "https://szkopul.edu.pl/problemset/problem/vvd6w7n7EXFVEg3nkqGxEirV/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pla/"
+  },
+  {
+    "code": "tab",
+    "stage": 1,
+    "year": 28,
+    "rating": 2400,
+    "name": "Tablica binarna",
+    "url": "https://szkopul.edu.pl/problemset/problem/3sQlWSD2omwi4M_wdqCbycIW/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_1_tab/"
+  },
+  {
+    "code": "sam",
+    "stage": 1,
+    "year": 12,
+    "rating": 2400,
+    "name": "Zadanie Samochodziki",
+    "url": "https://szkopul.edu.pl/problemset/problem/DNXEM9WX4TRCI0fFbWedf1qq/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "han",
+    "stage": 1,
+    "year": 33,
+    "rating": 2400,
+    "name": "Hanoj",
+    "url": "https://szkopul.edu.pl/problemset/problem/ZaEHdvJb9rH4mtVMHpBTxGWY/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_han/"
+  },
+  {
+    "code": "cuk",
+    "stage": 1,
+    "year": 28,
+    "rating": 2400,
+    "name": "Cukiernia",
+    "url": "https://szkopul.edu.pl/problemset/problem/rr3lU0T8pNn2mAbL07wBTZT3/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi28_1_cuk/"
+  },
+  {
+    "code": "rep",
+    "stage": 1,
+    "year": 24,
+    "rating": 2300,
+    "name": "Reprezentacje r\u00f3\u017cnicowe",
+    "url": "https://szkopul.edu.pl/problemset/problem/WLKPphrG7df9acKBOlEMEKY3/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_1_rep/"
+  },
+  {
+    "code": "klu",
+    "stage": 1,
+    "year": 26,
+    "rating": 2200,
+    "name": "Klubowicze 2",
+    "url": "https://szkopul.edu.pl/problemset/problem/iNO3dMisUj2wQ_ywbKfWLlpi/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pie",
+    "stage": 1,
+    "year": 22,
+    "rating": 2200,
+    "name": "Zadanie Piecz\u0119\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/VbW8KlWy9WK3aYvK55X96X7P/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "tes",
+    "stage": 1,
+    "year": 17,
+    "rating": 2100,
+    "name": "Test na inteligencj\u0119",
+    "url": "https://szkopul.edu.pl/problemset/problem/Ak4wWPkNtHpF-OiulN1gixfW/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "wyr",
+    "stage": 1,
+    "year": 33,
+    "rating": 2100,
+    "name": "Wyra\u017cenie arytmetyczne",
+    "url": "https://szkopul.edu.pl/problemset/problem/4ZyJsnINeZGNy0dfeSorm-8V/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_wyr/"
+  },
+  {
+    "code": "pra",
+    "stage": 1,
+    "year": 25,
+    "rating": 1900,
+    "name": "Prawnicy",
+    "url": "https://szkopul.edu.pl/problemset/problem/KkN5UonnNGIG3AuMqoI6xr62/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi25_1_pra/"
+  },
+  {
+    "code": "lit",
+    "stage": 1,
+    "year": 19,
+    "rating": 1900,
+    "name": "Zadanie Litery",
+    "url": "https://szkopul.edu.pl/problemset/problem/V1PYHlhJQGTY6KR5ODoTTYU4/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "slo",
+    "stage": 1,
+    "year": 16,
+    "rating": 1900,
+    "name": "Zadanie S\u0142onie",
+    "url": "https://szkopul.edu.pl/problemset/problem/hVt8GQhxDxdYzrhLngOSJuzS/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pin",
+    "stage": 1,
+    "year": 11,
+    "rating": 1900,
+    "name": "PIN-kod",
+    "url": "https://szkopul.edu.pl/problemset/problem/g75YwH_dmmU-iDNvnI3Ym0Wf/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "hak",
+    "stage": 1,
+    "year": 34,
+    "rating": 1900,
+    "name": "Hanoj kontratakuje",
+    "url": "https://szkopul.edu.pl/problemset/problem/Vg3IYa-S857LFPJM1oeX05WH/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "bud",
+    "stage": 1,
+    "year": 31,
+    "rating": 1900,
+    "name": "Budowa lotniska",
+    "url": "https://szkopul.edu.pl/problemset/problem/E0WdV0P4l3hYG2WAuFWyQ-TV/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi31_1_bud/"
+  },
+  {
+    "code": "poc",
+    "stage": 1,
+    "year": 30,
+    "rating": 1700,
+    "name": "Poci\u0105g towarowy",
+    "url": "https://szkopul.edu.pl/problemset/problem/U5dJG9pa-TT5cl-5Fkf8SrwB/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_1_poc/"
+  },
+  {
+    "code": "kra",
+    "stage": 1,
+    "year": 13,
+    "rating": 1700,
+    "name": "Zadanie Kr\u0105\u017cki",
+    "url": "https://szkopul.edu.pl/problemset/problem/fYXVXOreVxlXTRoHZJXyXF2l/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pla",
+    "stage": 1,
+    "year": 15,
+    "rating": 1700,
+    "name": "Plakatowanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/au-E9FH96-3U9rCKhcNsD5n9/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "zam",
+    "stage": 1,
+    "year": 32,
+    "rating": 1700,
+    "name": "Zamek cykliczny",
+    "url": "https://szkopul.edu.pl/problemset/problem/mLyF3KRZMSxwdnrKhXMOjUFJ/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_zam/"
+  },
+  {
+    "code": "sab",
+    "stage": 1,
+    "year": 24,
+    "rating": 1600,
+    "name": "Sabota\u017c",
+    "url": "https://szkopul.edu.pl/problemset/problem/CUjJDGGSEZmO7HvdZU4FKrL6/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_1_sab/"
+  },
+  {
+    "code": "dom",
+    "stage": 1,
+    "year": 29,
+    "rating": 1600,
+    "name": "Domino",
+    "url": "https://szkopul.edu.pl/problemset/problem/_4AAMIim7XilS6G_v6zD-Vsh/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi29_1_dom/"
   },
   {
     "code": "wal",
-    "name": "Walki robotów",
-    "omowienie_url": "https://oi.edu.pl/l/oi32_1_wal/",
-    "rating": 800,
     "stage": 1,
+    "year": 32,
+    "rating": 1600,
+    "name": "Walki robot\u00f3w",
     "url": "https://szkopul.edu.pl/problemset/problem/lk3fxEbWZRKSfjpHbEQT9wGN/site/",
-    "year": 32
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_wal/"
   },
   {
-    "code": "sil",
-    "name": "Siłownia dla początkujących",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_sil/",
-    "rating": 800,
+    "code": "gil",
     "stage": 1,
-    "url": "https://szkopul.edu.pl/problemset/problem/8mv7478o3qluQ4Wcr-K3Onb9/site/",
-    "year": 33
+    "year": 17,
+    "rating": 1600,
+    "name": "Gildie",
+    "url": "https://szkopul.edu.pl/problemset/problem/Oys6jiVOIap59lYCHRwDMbNT/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "fla",
+    "stage": 1,
+    "year": 24,
+    "rating": 1500,
+    "name": "Flappy Bird",
+    "url": "https://szkopul.edu.pl/problemset/problem/eLy9p2a1VStZ4y9y-LdeB-8f/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_1_fla/"
+  },
+  {
+    "code": "szt",
+    "stage": 1,
+    "year": 34,
+    "rating": 1400,
+    "name": "Sztuczka magiczna",
+    "url": "https://szkopul.edu.pl/problemset/problem/ll7GUlpkvRXwZdYCg-PXscc7/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kol",
+    "stage": 1,
+    "year": 34,
+    "rating": 1400,
+    "name": "Kolorowy ogr\u00f3d",
+    "url": "https://szkopul.edu.pl/problemset/problem/Zz0tdm884c_d5MCR408ZPzIG/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "ska",
+    "stage": 1,
+    "year": 12,
+    "rating": 1400,
+    "name": "Zadanie Skarbonki",
+    "url": "https://szkopul.edu.pl/problemset/problem/lm7lS3cC3aTRwlRaCztGRkov/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "pod",
+    "stage": 1,
+    "year": 24,
+    "rating": 1300,
+    "name": "Podzielno\u015b\u0107",
+    "url": "https://szkopul.edu.pl/problemset/problem/cSnlafnvkbirhnQrS9CQ9MEw/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi24_1_pod/"
+  },
+  {
+    "code": "usu",
+    "stage": 1,
+    "year": 32,
+    "rating": 1300,
+    "name": "Usuwanie",
+    "url": "https://szkopul.edu.pl/problemset/problem/W8B2SfdW3eGzE3n-vOuHrT3W/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi32_1_usu/"
   },
   {
     "code": "bag",
-    "name": "Bagaż podręczny",
-    "omowienie_url": "https://oi.edu.pl/l/oi33_1_bag/",
-    "rating": 800,
     "stage": 1,
+    "year": 33,
+    "rating": 1100,
+    "name": "Baga\u017c podr\u0119czny",
     "url": "https://szkopul.edu.pl/problemset/problem/d-ZnVW_CRkLkGBmjkge89h5r/site/",
-    "year": 33
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_bag/"
+  },
+  {
+    "code": "ply",
+    "stage": 1,
+    "year": 30,
+    "rating": 1000,
+    "name": "P\u0142ytkie nawiasowania",
+    "url": "https://szkopul.edu.pl/problemset/problem/KlznBqTfieN-sWvUfTD0BJdT/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_1_ply/"
+  },
+  {
+    "code": "sil",
+    "stage": 1,
+    "year": 33,
+    "rating": 900,
+    "name": "Si\u0142ownia dla pocz\u0105tkuj\u0105cych",
+    "url": "https://szkopul.edu.pl/problemset/problem/8mv7478o3qluQ4Wcr-K3Onb9/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi33_1_sil/"
+  },
+  {
+    "code": "pre",
+    "stage": 1,
+    "year": 34,
+    "rating": 800,
+    "name": "Prezenty",
+    "url": "https://szkopul.edu.pl/problemset/problem/TSAYIEWldfgSCwwdtbYrU0fr/site/",
+    "omowienie_url": null
+  },
+  {
+    "code": "kol",
+    "stage": 1,
+    "year": 30,
+    "rating": 800,
+    "name": "Kolorowy w\u0105\u017c",
+    "url": "https://szkopul.edu.pl/problemset/problem/GzVKpGwP7huOf_gNK4ZnIPn1/site/",
+    "omowienie_url": "https://oi.edu.pl/l/oi30_1_kol/"
   }
 ]

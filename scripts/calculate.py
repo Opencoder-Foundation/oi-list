@@ -91,18 +91,18 @@ def get_problems_elo(num: int) -> tuple[dict[str, float], dict[str, float]]:
         )   
     return res, people
 
-res, people = get_problems_elo(33)
+res, people = get_problems_elo(34)
 
 people_res = []
 
 for name, rating in people.items():
     people_res.append({
-        "year": 33,
+        "year": 34,
         "name": name,
         "rating": rating
     })
 
-for i in range(33):
+for i in range(34):
     if os.path.exists(f"data/{i}oi.csv"):
         log.info(f"[calculating] {i}th OI")
 

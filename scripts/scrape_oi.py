@@ -22,11 +22,36 @@ def flatten_columns(cols):
         parts = [str(x).strip() for x in tup if not str(x).startswith("Unnamed")]
         flat.append(parts[-1] if parts else str(tup[-1]))
     return flat
+
+# Z jakiegoś powodu w 34 OI etap 1 jakieś szkoły mają escape char
+def fix_extra_cells(res):
+    res = res.astype(object)
+    res.columns = [str(c).strip() for c in res.columns]
+    unnamed_cols = [c for c in res.columns if c.startswith("Unnamed")]
+    if not unnamed_cols:
+        return res
+
+    if len(unnamed_cols) == 1 and "szkoła" in res.columns and "miejscowość" in res.columns:
+        unnamed = unnamed_cols[0]
+        mask = res[unnamed].notna()
+        if mask.any():
+            cols = list(res.columns)
+            school_idx = cols.index("szkoła")
+            unnamed_idx = cols.index(unnamed)
+            res.loc[mask, "szkoła"] = (
+                res.loc[mask, "szkoła"].astype(str) + " " + res.loc[mask, "miejscowość"].astype(str)
+            )
+            for j in range(school_idx + 1, unnamed_idx):
+                res.loc[mask, cols[j]] = res.loc[mask, cols[j + 1]]
+
+    return res[[c for c in res.columns if not c.startswith("Unnamed")]]
+
 def fetch_oi(num: int, etap: int, base: str) -> pd.DataFrame:
     url = base.format(num=num, etap=etap)
     res = pd.read_html(url)
     res = pd.concat(res, ignore_index=True)
     res.columns = flatten_columns(res.columns)
+    res = fix_extra_cells(res)
 
     if "imię" in res.columns:
         res = res[res["imię"].notna() & res["nazwisko"].notna()] 
@@ -82,7 +107,7 @@ def fetch_year(num: int, base: str) -> pd.DataFrame:
     )
     cols = ["imię i nazwisko"] + [c for c in reduced.columns if c != "imię i nazwisko"]
     return reduced[cols]
-for i in range(11, 34):
+for i in range(11, 35):
     if os.path.exists(f"data/{i}oi.csv"): continue
     os.makedirs(f"data/", exist_ok=True)
     df = fetch_year(i, "https://oi.edu.pl/l/{num}oi_{etap}etap_wyniki")
